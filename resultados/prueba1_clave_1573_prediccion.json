@@ -1,0 +1,16 @@
+{
+ "prueba": 1,
+ "semilla": 20350001,
+ "fecha": "2026-12-28",
+ "datos": "resultados/cifra_v1.txt (36v y 38r) frente a resultados/claro_v1.txt (37r-37v)",
+ "clave": "analisis/tabla_roma_1573.py, sin cambios",
+ "medida": "recuperado: parte de las letras del claro que salen en orden en la lectura, en trozos de 2+ letras",
+ "calibracion": {
+  "control_positivo": 0.97,
+  "control_positivo_barajadas_p99": 0.149
+ },
+ "P1": "el recuperado de la cifra real supera el percentil 99 de 200 tablas barajadas (p < 0,01)",
+ "P2": "el recuperado de la cifra real llega a 0.485 (la mitad del control positivo)",
+ "refuta": "recuperado menor o igual que el percentil 95 de las barajadas: la clave de 1573 no es la de esta carta",
+ "esperado": "inferido antes de mirar: refutada; esta cifra usa números del 23 al 38 y mayores, que la clave de 1573 no tiene"
+}

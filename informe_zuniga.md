@@ -107,3 +107,8 @@ claro de la época, con controles (tablas barajadas, *Quijote* cifrado), siguien
 - Cotejo letra a letra: las diferencias son sobre todo palabras que la cifra escribe con un grupo propio que sale una sola vez
   (umd, susd, agora, aunque) y confusiones r/l y l/m en marcas de encima pequeñas (inferido: lectura dudosa de la marca).
 
+## Publicación (2026-12-28)
+
+- Repositorio público: https://github.com/coforfe/carta-roma-1580 (con la autorización permanente para lecturas que han pasado su prueba).
+- Aviso en Cyphersolver: https://github.com/dbourdeau/cyphersolver/issues/4779. Índice de la serie actualizado (`cartas-cifradas`).
+

@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas).**
+**Part of the series [Letters in cipher, 1524-1687](https://github.com/coforfe/cartas-cifradas#carta-1580).**
 
 > **Status:**
 > - **Key reconstructed and tested**, with the prediction sealed before looking: the piece-wise system drawn from three paragraphs
@@ -11,7 +11,7 @@
 > - We have found no earlier reading of this key. Notice on Cyphersolver: [notice 4779](https://github.com/dbourdeau/cyphersolver/issues/4779).
 >   **Still needed:** review by an expert.
 
-**Go to:** [What it says](#what-it-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) ·
+**Go to:** [Context and people](#historical-context-and-people) · [What it says](#what-it-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) ·
 [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Limits](#limits) ·
 [Reproduce it](#how-to-reproduce-it)
 
@@ -48,17 +48,36 @@ España, MSS/18181, viewer image 41, CC BY 4.0; cropped.*
 - **How much the transcription errs.** It was made by a single reader, a Claude model.
 - **The exact day.** The endorsement says 3 October; in the letter's date line the day is hard to read (3 or 23?).
 
+<!-- contexto -->
 ## Historical context and people
 
-In 1580 Philip II took the throne of Portugal; in the autumn he was at Badajoz, where he received this letter. From Rome, Alcañices
-reports on his dealings with Pope Gregory XIII and his circle. In the plain part of ff. 38r-38v he tells how **Ruy Gómez de Silva**,
-who lived in Rome as ambassador of Portugal, came to see him and take his leave before going to kiss the King's hand.
+**Why it was written.** In 1580 Philip II became King of Portugal, and in the autumn he was at Badajoz. His envoy in Rome reports on the treatment of the legate, a dispute over jurisdictions with the pope, and a proposal of the Dean of Calahorra that he had discussed with the Viceroy of Naples.
 
-People in the cipher part:
-- **Jacopo (Giacomo) Boncompagni**, son of Pope Gregory XIII.
-- **The Viceroy of Naples.** By the date, Juan de Zúñiga (viceroy 1579-1582; inferred, NOT VERIFIED here).
-- **The Dean of Calahorra**, author of a proposal («plática») the King had asked to be looked into.
-- **The legate**, whose treatment had caused offence (NOT VERIFIED who he was).
+**What was worrying them.** Not spoiling the “road that is now open” for negotiating with Gregory XIII. And money: Giacomo Boncompagni, the pope's son, had suggested to his father offering the King the subsidy for an expedition to England. The pope answered that, now that he was King of Portugal, Philip would not need so much help.
+
+**Who is who**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Portrait of Philip II"></a><br><sub><b><a href="https://en.wikipedia.org/wiki/Philip_II_of_Spain">Philip II</a></b><br>recipient</sub></td>
+</tr>
+</table>
+
+- *Writer:* don **Álvaro de Borja, Marquis of Alcañices**, in Rome on Philip II's business (signature and endorsement).
+- *Recipient:* **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**.
+- *Mentioned:* **[Gregory XIII](https://en.wikipedia.org/wiki/Pope_Gregory_XIII)**; his son **[Giacomo Boncompagni](https://en.wikipedia.org/wiki/Giacomo_Boncompagni)**; the Viceroy of Naples (by the date, Juan de Zúñiga; inferred); the Dean of Calahorra, author of a proposal the King had ordered to be studied; the Cardinal of Como; the legate (NOT VERIFIED who he was); and, in the plain part, Ruy Gómez de Silva, Portugal's ambassador in Rome, who came to take his leave before going to kiss the King's hand.
+
+*Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
+
+<details><summary><b>Portraits: artists, dates and licences</b></summary>
+
+The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cropped and reduced. Not all of them are from the time of the letter. Artist, date and identification are those given by Commons.
+
+- **Philip II:** Sofonisba Anguissola, 1565. Public domain. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## What it says, in Spanish and English
 
@@ -172,3 +191,4 @@ python3 -I analisis/edicion_1580_v2.py .
 - **This work:** code under the MIT licence ([LICENSE](LICENSE)); texts, figures and results under CC BY 4.0
   ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
 - Transcription, table and reading made with Claude Code (Claude, by Anthropic), directed by the author.
+- **Portraits:** Wikimedia Commons, each under the licence given in [its section](#historical-context-and-people).

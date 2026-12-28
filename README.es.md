@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md).**
+**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1580).**
 
 > **Estado:**
 > - **Clave reconstruida y probada**, con la predicción sellada antes de mirar: el sistema por piezas que sacamos de tres párrafos lee
@@ -11,7 +11,7 @@
 > - No hemos encontrado ninguna lectura anterior de esta clave. Aviso en Cyphersolver: [aviso 4779](https://github.com/dbourdeau/cyphersolver/issues/4779).
 >   **Falta** que lo revise una persona experta.
 
-**Ir a:** [Qué dice](#qué-dice-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·
+**Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dice](#qué-dice-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·
 [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) ·
 [Reproducirlo](#cómo-reproducirlo)
 
@@ -49,17 +49,36 @@ Nacional de España, MSS/18181, imagen 41 del visor, CC BY 4.0; recortada.*
 - **Cuánto falla la transcripción.** La hizo un solo lector, un modelo de Claude.
 - **El día exacto.** El sobrescrito dice 3 de octubre; en la línea de fecha de la carta el día se lee mal (¿3 o 23?).
 
+<!-- contexto -->
 ## Contexto histórico y personajes
 
-En 1580 Felipe II se hizo con el trono de Portugal; en otoño estaba en Badajoz, donde recibió esta carta. Desde Roma, Alcañices le
-cuenta lo que trata con el papa Gregorio XIII y su entorno. En la parte en claro de 38r-38v cuenta que **Ruy Gómez de Silva**, que
-residía en Roma como embajador de Portugal, fue a verle y a despedirse antes de ir a besar la mano al Rey.
+**Por qué se escribió.** En 1580 Felipe II se hizo rey de Portugal, y en otoño estaba en Badajoz. Su enviado en Roma le informa del trato dado al legado, de un pleito de jurisdicciones con el papa y de una propuesta del deán de Calahorra que había consultado con el virrey de Nápoles.
 
-Personas que salen en la parte cifrada:
-- **Jacobo (Giacomo) Boncompagni**, hijo del papa Gregorio XIII.
-- **El virrey de Nápoles.** Por la fecha sería Juan de Zúñiga (virrey de 1579 a 1582; inferido, NO VERIFICADO aquí).
-- **El deán de Calahorra**, autor de una propuesta («plática») que el Rey había mandado estudiar.
-- **El legado**, cuyo trato había molestado en la corte (NO VERIFICADO de quién se trata).
+**Qué preocupaba.** No estropear el «camino que agora está abierto» para negociar con Gregorio XIII. Y el dinero: Jacobo Boncompagni, hijo del papa, le había propuesto a su padre ofrecer al Rey el subsidio para una «jornada a Ingalaterra». El papa respondió que, siendo ya rey de Portugal, Felipe no necesitaría tanta ayuda.
+
+**Quién es quién**
+
+<table align="center">
+<tr>
+<td align="center" valign="top" width="130"><a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"><img src="docs/img/retratos/1575_genova_felipe_ii.jpg" width="110" alt="Retrato de Felipe II"></a><br><sub><b><a href="https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a">Felipe II</a></b><br>recibe la carta</sub></td>
+</tr>
+</table>
+
+- *Escribe:* don **Álvaro de Borja, marqués de Alcañices**, en Roma por encargo de Felipe II (firma y sobrescrito).
+- *Recibe:* **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**.
+- *Se menciona a:* **[Gregorio XIII](https://es.wikipedia.org/wiki/Gregorio_XIII)**; su hijo **[Jacobo Boncompagni](https://es.wikipedia.org/wiki/Giacomo_Boncompagni)**; el virrey de Nápoles (por la fecha, Juan de Zúñiga; inferido); el deán de Calahorra, autor de una propuesta que el Rey había mandado estudiar; el cardenal de Como; el legado (NO VERIFICADO de quién se trata); y, en la parte en claro, Ruy Gómez de Silva, embajador de Portugal en Roma, que fue a despedirse antes de ir a besar la mano al Rey.
+
+*Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
+
+<details><summary><b>Retratos: autores, fechas y licencias</b></summary>
+
+Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), recortados y reducidos. No todos son de la época de la carta. Autor, fecha e identificación son los que da Commons.
+
+- **Felipe II:** Sofonisba Anguissola, 1565. Dominio público. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg)
+
+</details>
+
+<!-- /contexto -->
 
 ## Qué dice, en español y en inglés
 
@@ -172,3 +191,4 @@ python3 -I analisis/edicion_1580_v2.py .
 - **Este trabajo:** el código va con licencia MIT ([LICENSE](LICENSE)); textos, figuras y resultados, con CC BY 4.0
   ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
 - Transcripción, tabla y lectura hechas con Claude Code (Claude, de Anthropic), dirigido por el autor.
+- **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).

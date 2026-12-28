@@ -1,0 +1,21 @@
+{
+ "prueba": 2,
+ "semilla": 20350002,
+ "fecha": "2026-12-28",
+ "entrenamiento": [
+  "A",
+  "B",
+  "C"
+ ],
+ "apartado": "tramo D (resultados/apartada_prueba2.txt)",
+ "medida": "recuperado del claro de la época en la lectura con la tabla por piezas sacada de A, B y C",
+ "calibracion": {
+  "dejar_uno_fuera": 0.662,
+  "dejar_uno_fuera_barajadas_p99": 0.137,
+  "control_positivo": 0.624,
+  "control_positivo_barajadas_p99": 0.118
+ },
+ "P1": "en D, el recuperado supera el percentil 99 de 200 lecturas con piezas barajadas (p < 0,01)",
+ "P2": "en D, el recuperado llega a 0.562 (dejar un tramo fuera menos 0,10)",
+ "refuta": "recuperado menor o igual que el percentil 95 de las barajadas: la tabla por piezas no lee texto nuevo"
+}

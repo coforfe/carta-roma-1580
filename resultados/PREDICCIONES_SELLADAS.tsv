@@ -1,3 +1,5 @@
 prueba	archivo	sha256	fecha	sellado
 1	resultados/prueba1_clave_1573_prediccion.json	f73f90a1a77445974d990c55f71cec24edd4178829cf91fd786d9d21c639dbd1	2026-12-28T19:44:33+01:00	commit local propio, antes de comprobar
 1	resultados/prueba1_clave_1573_al_registrar.py.txt	d4521bbe350e5ed470d3d478bea32841c7a82e6f1c3ef54cd3fea1bc57ca34ca	2026-12-28T19:44:33+01:00	commit local propio, antes de comprobar
+2	resultados/prueba2_tabla_compuesta_prediccion.json	403c44089e590e32e17f47b2aa4fc1ac837be246da042323986452b175baf91b	2026-12-28T20:24:18+01:00	commit local propio, antes de comprobar
+2	resultados/prueba2_tabla_compuesta_al_registrar.py.txt	729a713419c241cd17f0a88bf806c83b607f6504484bdbf384c99ae2e5122230	2026-12-28T20:24:18+01:00	commit local propio, antes de comprobar

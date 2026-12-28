@@ -6,8 +6,18 @@ CC BY 4.0).
 
 ## Estado (2026-12-28)
 
-- **Hojas localizadas (comprobado):** imágenes 40-43 del visor de BNE Digital. La carta empieza en claro (imagen 40, hoja 35) y sigue en
-  cifra con el claro entre líneas (41-43). En la 41, los cinco primeros renglones de cifra no tienen el claro debajo.
+- **Cómo va la carta (comprobado en las imágenes descargadas):** 36r en claro (imagen 40 dcha.); 36v, cifra de 25 renglones (41 izda.);
+  37r-37v, descifrado de la época en hoja aparte (41 dcha., 42 izda.); 38r, cifra de 22 renglones cerrada con «ǂ» y luego claro
+  (42 dcha.); 38v, final en claro, fecha y firma (43 izda.). Lo que se ve entre líneas en 36v y en 38v es la tinta del otro lado,
+  transparentada del revés: no hay glosa entre líneas.
+- **Transcripción v1 (2026-12-28):** cifra en `resultados/cifra_v1.txt` (714 grupos: 386 en 36v y 328 en 38r; 29 dudosos; 182 tipos
+  distintos), guardada antes de leer el claro (commit 18ae8d5). Descifrado de la época en `resultados/claro_v1.txt` (40 renglones,
+  1524 letras legibles). Un solo lector; reglas en `analisis/protocolo_transcripcion_v1.md`.
+- **El descifrado de 37r-37v cubre los dos bloques de cifra (inferido):** acaba con la misma marca «ǂ» que la cifra de 38r, y da 2,1
+  letras por grupo (con solo 36v serían 3,9), lo que cabe en una cifra por sílabas.
+- **Asunto del pasaje cifrado (del descifrado de la época):** el legado y las jurisdicciones; la plática del deán de Calahorra con el
+  virrey de Nápoles; el subsidio y una jornada a Inglaterra que Jacobo Boncompagni dijo haber propuesto al papa, ahora que Felipe II
+  era rey de Portugal.
 - **Fecha (comprobado en la imagen descargada):** «de Roma a [día] de Oct.e 1580»; el día parece 23 o 3 (NO VERIFICADO).
 - **Firma:** «… de Borja» bajo «besa los pies de V. Mag. su menor criado» (comprobado); el nombre de pila, sin leer (¿Juan?,
   NO VERIFICADO). Quién era este Borja en Roma en 1580 está por mirar.
@@ -22,7 +32,7 @@ CC BY 4.0).
 
 ## Pruebas preparadas
 
-Ninguna por ahora. La primera será aplicar sin tocar la clave sellada de Roma 1573 a una parte apartada de la cifra y compararla con el
+Ninguna escrita todavía. La primera será aplicar sin tocar la clave sellada de Roma 1573 a una parte apartada de la cifra y compararla con el
 claro de la época, con controles (tablas barajadas, *Quijote* cifrado), siguiendo el método de las cartas hermanas.
 
 ## Pruebas

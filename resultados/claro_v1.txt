@@ -1,0 +1,44 @@
+# Descifrado de la época de la carta de Roma de 1580 (BNE MSS/18181, h. 37r-37v; imágenes 41 dcha. y 42 izda.). Transcripción v1, un lector (Claude), 2026-12-28.
+# Copiado DESPUÉS de guardar la cifra (commit 18ae8d5). Corresponde, en bloque, a la cifra de 36v y 38r: acaba con la misma marca «ǂ» que cierra la cifra de 38r (inferido).
+# Grafía de la carta, sin acentos; abreviaturas desarrolladas solo cuando son seguras (q = que se deja como q). [?] = palabra ilegible; [palabra?] = lectura dudosa.
+# Las palabras que tapa la tinta del otro lado o una mancha van como [?].
+G 37r [acerca tachado] acerca [?] del sentimiento acerca del tratamiento
+G 37r del legado [illmo?] toda satisfacion y los descontentamien
+G 37r tos q dixe q el hauia escrito entienda q solo fueron del mismo
+G 37r negocios y [?] y q de todo lo demas dizen
+G 37r q a mi me [afirma?] estar muy contento
+G 37r al virrey de naples escriui acerca de la platica q el dean
+G 37r de calahorra propuso a v md para q me [?] auisase
+G 37r de lo q se deue hazer en aquel negocio y
+G 37r y aduierta de lo q [?]
+G 37r aunq me ha respondido q le parescia q deuia yo pro
+G 37r curar saber por via del cardenal de como si su sd ha
+G 37r uia passado aquella platica con el dean me paresce
+G 37r de gran inconuiniente pues seria facil cosa q el papa
+G 37r no gustasse de q el card de como lo entendiesse y q
+G 37r quica seria obligalle a dezir o q no se le acordaua de
+G 37r tal platica o a negalla con lo qual se ponia en peli
+G 37r gro de q se perdiesse este camino q agora esta abierto
+G 37r para negociar por el q a mi juyzio le tengo por el mas
+G 37r seguro segun lo q he podido entender de algunas pala
+G 37r bras q en razon desto me dizen q ha dicho el papa y de
+G 37r todo ello y de lo demas q se me ha offrescido he auisado
+G 37r al virrey de naples y quando su respuesta tuuiere se
+G 37r attendera a ver lo q en esto se deue hazer como v m
+G 37r lo manda
+G 37r y en lo q toca al ressentimiento por agora no me paresce
+G 37r q ay q tratar dello pues la resolucion en lo de las juris
+G 37r dictiones va al passo q hasta aqui ha andado y presupo
+G 37r ne v md q el ressentimiento se ha de hazer hauiendo
+G 37v precedido el componerse lo de las jurisdictiones pri
+G 37v mero
+G 37v jacobo boncompano me escriuio desde la villa q hauia
+G 37v dicho a su sd que esta era buena occasion de persuadir
+G 37v a v md q hiziesse jornada a ingalaterra y q para ello
+G 37v podia offrescer a v md el subsidio y q el papa le hauia
+G 37v respondido q agora q v md era rey de portugal no ternia
+G 37v tanta necessidad de ayuda para la jornada y q otra
+G 37v vez q se hauia mouido esta platica su sd hauia he
+G 37v cho vn gran offrescimiento para esta empresa y q
+G 37v hablo con mucho gusto en ello aunq no le salio
+G 37v a nada en lo del subsidio

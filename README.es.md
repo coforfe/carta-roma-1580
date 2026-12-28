@@ -8,7 +8,7 @@
 > - **Clave reconstruida y probada**, con la predicción sellada antes de mirar: el sistema por piezas que sacamos de tres párrafos lee
 >   el cuarto, apartado, con el 59,5 % de sus letras (tablas barajadas, 16,5 % como mucho).
 > - **La carta ya tiene su descifrado de la época**, en hoja aparte. Lo nuevo es la clave y el sistema, no el contenido.
-> - No hemos encontrado ninguna lectura anterior de esta clave. Aviso en Cyphersolver: AVISO_CYPHERSOLVER.
+> - No hemos encontrado ninguna lectura anterior de esta clave. Aviso en Cyphersolver: [aviso 4779](https://github.com/dbourdeau/cyphersolver/issues/4779).
 >   **Falta** que lo revise una persona experta.
 
 **Ir a:** [Qué dice](#qué-dice-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·

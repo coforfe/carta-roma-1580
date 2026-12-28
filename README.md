@@ -8,7 +8,7 @@
 > - **Key reconstructed and tested**, with the prediction sealed before looking: the piece-wise system drawn from three paragraphs
 >   reads the fourth, held out, recovering 59.5 % of its letters (shuffled tables, 16.5 % at most).
 > - **The letter already has its period decipherment**, on a separate sheet. What is new is the key and the system, not the content.
-> - We have found no earlier reading of this key. Notice on Cyphersolver: AVISO_CYPHERSOLVER.
+> - We have found no earlier reading of this key. Notice on Cyphersolver: [notice 4779](https://github.com/dbourdeau/cyphersolver/issues/4779).
 >   **Still needed:** review by an expert.
 
 **Go to:** [What it says](#what-it-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) ·

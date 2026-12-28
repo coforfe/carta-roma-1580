@@ -19,6 +19,20 @@ ARR = sorted(set(ARR))
 FIN = ["", "n", "s", "r", "l", "d", "z", "x", "c", "m", "t", "ns", "rs", "st"]
 VOC = "aeiou"
 ALFA = 4.0
+P_HUECO = 0.003      # un grupo puede corresponder a 1-3 palabras del claro que no casan (hueco [?], mala lectura); no se cuenta
+
+
+def reticulo(grupos, palabras):
+    """El de alinear_pares, más saltos de 1 a 3 palabras enteras («~») desde cada límite de palabra."""
+    E, m = ap.reticulo(grupos, palabras)
+    lim = [0]
+    for w in palabras:
+        lim.append(lim[-1] + len(w))
+    for i0, j in enumerate(lim[:-1]):
+        for n in (1, 2, 3):
+            if i0 + n < len(lim):
+                E[j].append((lim[i0 + n], "~"))
+    return E, m
 
 
 def piezas(g):
@@ -52,6 +66,8 @@ def modelo(cuentas_grupo, cuentas_piezas):
         return (cuentas_piezas[k][c].get(x, 0) + ALFA * _prior(k, x)) / (n + ALFA)
 
     def p(g, s):
+        if s == "~":
+            return P_HUECO
         q = piezas(g)
         if q is None:
             return pg(g, s)
@@ -68,7 +84,7 @@ def modelo(cuentas_grupo, cuentas_piezas):
 
 def entrenar(datos, tramos, vueltas=ap.VUELTAS):
     """Arranca de la alineación grupo a grupo de alinear_pares (sus cuentas, pasadas a piezas) y sigue con EM por piezas."""
-    RET = {t: ap.reticulo(*datos[t]) for t in tramos}
+    RET = {t: reticulo(*datos[t]) for t in tramos}
     tab0, _ = ap.entrenar(datos, tramos, decir=lambda *a: None)
     cg, cp = defaultdict(Counter), {k: defaultdict(Counter) for k in "AVF"}
     for g, c in tab0.items():
@@ -109,7 +125,7 @@ def entrenar(datos, tramos, vueltas=ap.VUELTAS):
                 for j, k, s, lw in W[i]:
                     if k in B[i + 1]:
                         post = math.exp(F[i][j] + lw + B[i + 1][k] - Z)
-                        if post <= 1e-4:
+                        if post <= 1e-4 or s == "~":
                             continue
                         if q is None:
                             ng[g][s] += post

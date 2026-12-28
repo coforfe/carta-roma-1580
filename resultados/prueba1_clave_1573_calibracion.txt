@@ -1,0 +1,7 @@
+prueba 1 · calibrar · semilla 20350001 · grupos de la cifra con forma traducible 693 · letras del claro 1491
+  control positivo 1: recuperado 0.973; barajadas p99 0.154
+  control positivo 2: recuperado 0.966; barajadas p99 0.138
+  control positivo 3: recuperado 0.979; barajadas p99 0.133
+  control positivo 4: recuperado 0.976; barajadas p99 0.127
+  control positivo 5: recuperado 0.957; barajadas p99 0.126
+control positivo, media: 0.970; barajadas (5 x 40) p95 0.128, p99 0.149

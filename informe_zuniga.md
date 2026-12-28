@@ -32,16 +32,33 @@ CC BY 4.0).
 
 ## Pruebas preparadas
 
-**Prueba 1 · la clave sellada de Roma 1573, sin tocar (preparada y sellada el 2026-12-28, sin hacer).**
-- Script `analisis/prueba_clave_1573.py` (semilla 20350001); clave copiada sin cambios de CartaRoma1573 (`analisis/tabla_roma_1573.py`).
-- Paso de notación decidido por la forma del trazo antes de aplicar la clave: + → e; punto → i (el palito de 1573); cola e/s → a;
-  lazo b → o; rasgo ' → u; ^, v, = y _ se quitan (lo más favorable a la clave). Los grupos sin valor en 1573 se saltan.
-- Medida: «recuperado» frente al descifrado de la época (37r-37v). Control positivo (Quijote cifrado con la clave de 1573 y un 4 % de
-  grupos cambiados): 0,970; sus barajadas, p99 0,149. Control negativo: 200 tablas barajadas.
-- Predicción sellada en el commit c929bf3: P1, supera el p99 de las barajadas; P2, llega a 0,485; refuta, ≤ p95.
-- Esperado (inferido antes de mirar): refutada, porque esta cifra usa números del 23 al 38 y más, que la clave de 1573 no tiene.
+Ninguna. (La prueba 1 ya está hecha: ver «Pruebas».)
 claro de la época, con controles (tablas barajadas, *Quijote* cifrado), siguiendo el método de las cartas hermanas.
 
 ## Pruebas
 
-Ninguna hecha.
+### Prueba 1 · la clave sellada de Roma 1573, sin tocar (2026-12-28)
+
+- **Scripts:** `analisis/prueba_clave_1573.py` (calibrar, comprobar); clave `analisis/tabla_roma_1573.py`, copia sin cambios de CartaRoma1573.
+- **Semilla:** 20350001.
+- **Orden:** cifra guardada (18ae8d5) → claro (57d43fc) → script y calibración (23341d9) → predicción sellada (c929bf3) → comprobar.
+- **Resultados:** `resultados/prueba1_clave_1573_calibracion.txt`, `resultados/prueba1_clave_1573_resultado.txt`.
+- **Predicción sellada:** commit c929bf3.
+
+**Antes de mirar.** La pregunta era si la clave de 1573 lee la cifra de 36v y 38r, frente al descifrado de la época (37r-37v).
+- Paso de marcas, decidido por la forma: + → e; punto → i; cola → a; lazo → o; rasgo → u. ^, v, = y _ se quitaban.
+- Control positivo: el *Quijote* cifrado así, con un 4 % de errores, recupera 0,970.
+- P1: superar el p99 de 200 tablas barajadas. P2: llegar a 0,485. Refuta: quedar en el p95 o por debajo.
+- Esperado (inferido): refutada.
+
+**Resultado (comprobado).**
+- Solo el 47 % de los grupos tiene valor en la clave de 1573.
+- Recupera 0,074 de las letras del claro. Las barajadas dan p95 0,070, p99 0,085 y máximo 0,086 (p = 0,035).
+- P1 no se cumple; P2 tampoco (0,074 frente a 0,485).
+- No cae en la zona de refutación por muy poco: queda entre el p95 y el p99.
+- La lectura no se parece al castellano («paiaififedpafaatitiiadati…»).
+
+**Límite.**
+- Conclusión: **la clave de 1573 no lee esta carta.** La pequeña ventaja sobre las barajadas no es una lectura.
+- Inferido: esa ventaja puede venir de que las marcas de vocal se escriben de forma parecida, sin que los números valgan lo mismo.
+- Siguiente paso natural: sacar la tabla de esta misma carta alineando la cifra con su descifrado. Se aparta antes una parte sin mirar.

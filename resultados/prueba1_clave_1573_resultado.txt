@@ -1,0 +1,8 @@
+prueba 1 · comprobar · semilla 20350001
+grupos traducibles 693; con valor en la clave de 1573 0.47
+recuperado 0.074; barajadas p95 0.070, p99 0.085, máx 0.086; p = 0.0348
+P1 (supera el p99 de las barajadas): no se cumple
+P2 (llega a 0.485): no se cumple
+refuta (≤ p95 de las barajadas): no
+lectura (primeras 300 letras): paiaififedpafaatitiiadatipatauapifoqufaquititatitipadfaiupesadififefetidufelaseiseuetiiieatileaituileuisatiseuifotiuegisafaleseitifefaaseuifiseduofatisesepatidufaaatifeuoquiqutipaifafequipifatesapoasitisiadfepatiaigoaseuepifosatiiqusaduuatilisaaiulesetiduetilefagseatilequfoliiupecomoteuiseapoauiiuet
+claro   (primeras 300 letras): acercadelsentimientoacercadeltratamientodellegadotodasatisfacionilosdescontentamientosqdixeqelauiaescritoentiendaqsolofuerondelmismonegociosiiqdetodolodemasdizenqamimeestarmuicontentoaluirreidenaplesescriuiacercadelaplaticaqeldeandecalaorrapropusoaumdparaqmeauisasedeloqsedeueazerenaquelnegocioiiadui

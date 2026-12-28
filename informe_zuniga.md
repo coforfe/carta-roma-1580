@@ -8,7 +8,10 @@ CC BY 4.0).
 
 - **Hojas localizadas (comprobado):** imágenes 40-43 del visor de BNE Digital. La carta empieza en claro (imagen 40, hoja 35) y sigue en
   cifra con el claro entre líneas (41-43). En la 41, los cinco primeros renglones de cifra no tienen el claro debajo.
-- **Fecha:** «de Roma a 23 de oct.e 1580», leída en pantalla; el día, NO VERIFICADO. Firmante sin leer (NO VERIFICADO).
+- **Fecha (comprobado en la imagen descargada):** «de Roma a [día] de Oct.e 1580»; el día parece 23 o 3 (NO VERIFICADO).
+- **Firma:** «… de Borja» bajo «besa los pies de V. Mag. su menor criado» (comprobado); el nombre de pila, sin leer (¿Juan?,
+  NO VERIFICADO). Quién era este Borja en Roma en 1580 está por mirar.
+- **El sobrescrito de la imagen 40 (izda.)** es de la carta anterior: «Roma. A Su Mag.d. Fran.co de Vera a 19 de 7bre 1580».
 - **Sistema a la vista (inferido):** número seguido de una marca (+, punto, «e», «ð»…), del mismo tipo que la cifra de Roma de 1573
   (número = consonante, marca = vocal). Que sea la misma tabla está por probar.
 - **Las «descifradas» de la ficha** (h. 69-76v y 166; imágenes 72-79 y 172) son copias en claro de cartas de Olivares de 1582-1583, sin la

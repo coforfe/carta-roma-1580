@@ -32,7 +32,22 @@ CC BY 4.0).
 
 ## Pruebas preparadas
 
-Ninguna. (La prueba 1 ya está hecha: ver «Pruebas».)
+**Prueba 2 · tabla sacada de la propia carta, comprobada en el tramo D (en calibración, sin sellar, 2026-12-28).**
+- Tramos (`analisis/partir_tramos.py`, solo por longitudes): la cifra se corta en sus «!»; el claro, en sus párrafos.
+  A = 96 grupos, B = 335, C = 97 (entrenamiento) y D = 179 (apartado: «Jacobo Boncompagni…» hasta «…subsidio»).
+- **Grupo a grupo** (`analisis/prueba_tabla_propia.py`, alineador de Gondomar adaptado), descartado:
+  - dejando un tramo fuera recupera 0,207 (barajadas, p99 0,192);
+  - el control positivo no supera a las barajadas (`resultados/prueba2_tabla_propia_calibracion.txt`).
+- **Visto en la alineación del tramo A (entrenamiento):** cada grupo se compone de tres piezas.
+  - El número da la consonante: 24 t, 16 m, 15 l, 6 d, 7 c.
+  - La marca de detrás da la vocal: + a, punto e, b i, cola o.
+  - La marca de encima da la consonante final: ^ n, = s, v r.
+  - Ejemplos: «sentimiento» = 23.^ 24b 16b 3^ 24e; «tratamiento» = 36+ 24+ 16b 4^ 24e.
+- **Por piezas** (`analisis/prueba_tabla_compuesta.py`, `analisis/alinear_piezas.py`):
+  - dejando un tramo fuera, 0,337 (barajadas, p99 0,144); está en `resultados/prueba2_tabla_compuesta_calibracion_borrador1.txt`;
+  - pero el control positivo estaba mal construido (0,025), y el EM por piezas cae en soluciones con casi todo «e».
+- Problema probable: el claro de B tiene huecos ([?]) que el alineador no puede saltar en mitad de un tramo. Sin resolver.
+- No se ha mirado D con ninguna tabla.
 claro de la época, con controles (tablas barajadas, *Quijote* cifrado), siguiendo el método de las cartas hermanas.
 
 ## Pruebas

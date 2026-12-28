@@ -1,0 +1,6 @@
+prueba 2 · calibrar · semilla 20350002 · tramos de entrenamiento 3 · grupos 528
+  fuera el tramo A: recuperado 0.166; barajadas p95 0.244, máx 0.285
+  fuera el tramo B: recuperado 0.205; barajadas p95 0.170, máx 0.189
+  fuera el tramo C: recuperado 0.252; barajadas p95 0.230, máx 0.274
+dejar uno fuera, agregado: 0.207; barajadas p95 0.177, p99 0.192
+control positivo (Quijote, tabla inventada como la real; nulos 0.117): recuperado 0.174; barajadas p95 0.185, p99 0.201

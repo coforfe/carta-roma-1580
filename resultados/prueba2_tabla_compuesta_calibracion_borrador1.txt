@@ -1,0 +1,12 @@
+prueba 2 · calibrar · semilla 20350002 · tramos ['A', 'B', 'C'] · grupos 528
+  fuera el tramo A (compuesta): recuperado 0.150; barajadas p95 0.176, p99 0.192
+  fuera el tramo A (mixta): recuperado 0.145; barajadas p95 0.249, p99 0.290
+  fuera el tramo B (compuesta): recuperado 0.408; barajadas p95 0.128, p99 0.140
+  fuera el tramo B (mixta): recuperado 0.274; barajadas p95 0.175, p99 0.191
+  fuera el tramo C (compuesta): recuperado 0.261; barajadas p95 0.199, p99 0.230
+  fuera el tramo C (mixta): recuperado 0.265; barajadas p95 0.239, p99 0.261
+dejar uno fuera (compuesta): 0.337; barajadas p95 0.132, p99 0.144
+dejar uno fuera (mixta): 0.251; barajadas p95 0.177, p99 0.191
+variante elegida: compuesta (mayor ventaja sobre el p99 de las barajadas)
+tabla de entrenamiento: 14 números, vocales {'e': 'o', '.': 'e', 'b': 'e', '+': 'e'}, finales {'': '', '^': 'n', 'v': '', "'": 'l', '=': '', '_': '', ':': ''}
+control positivo (Quijote, tabla por piezas inventada, compuesta): recuperado 0.025; barajadas p95 0.053, p99 0.060

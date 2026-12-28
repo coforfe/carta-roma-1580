@@ -1,0 +1,20 @@
+# Generado por analisis/partir_tramos.py desde cifra_v1.txt y claro_v1.txt. Tramos D.
+C D 14+ 7e 8e 8e^ 7e' pt 17e: 16. 3= 3b 25b 18 6.= 6. 15+ 25b 15+ an? 12+ 25b
+C D 9 6b 7e 10 107* 21. 3= 24+ 4 22+ 79+ num 6. 20.v 231? 9 6bv 10 14s* 21.
+C D 12b 29b 9 23.: 14ev 17+ 6+ 9 bana? 28 21. 20+ 22+ 8 15e 20e 6b 9 18 33.:
+C D 7.v 9 14s* 4' 231? 8 23b 6b 18 28 21. 4' pt 20+ 15. 12+ 25b 9 22.= 20e^
+C D 6b 6e 21. 42 21 14s* 3 22+ 72* 17e 24. 17b 9 24+^ 24+ 17. 7. 23b 6+ 6
+C D 6. 10y 7? 6+ 20+ 22+: 15+ 14ev 17+ 6+ 28 21. 18 36+ 25. 29 21. 23. 12+ 25b
+C D 9 16e 25b 6e 3 24+ 35+ 24b 7+ 107* 12+ 25b 9 12. 7e 25^ 34+^ 18 33.: 7b
+C D 16b 4^ 24e 20+ 22+ 4= 24+ 3' 35. 23+ 28 21. 17+ 30e_ 7e^ 167? 7e 117= 24e 3^
+C D 3 15+ 67 17e 15. 23+ 15b 18 10 17+ 6+ 4^ 15e 6.' 231? 8 23b 6b 18
+G D jacobo boncompano me escriuio desde la villa que hauia
+G D dicho a su sd que esta era buena occasion de persuadir
+G D a v md que hiziesse jornada a ingalaterra y que para ello
+G D podia offrescer a v md el subsidio y que el papa le hauia
+G D respondido que agora que v md era rey de portugal no ternia
+G D tanta necessidad de ayuda para la jornada y que otra
+G D vez que se hauia mouido esta platica su sd hauia he
+G D cho vn gran offrescimiento para esta empresa y que
+G D hablo con mucho gusto en ello aunque no le salio
+G D a nada en lo del subsidio

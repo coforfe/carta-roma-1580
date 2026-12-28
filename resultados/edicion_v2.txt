@@ -1,0 +1,128 @@
+# Edición v2 (alinear_piezas_v2): tabla por piezas de los tramos A-D (analisis/alinear_piezas.py); lectura literal de la clave.
+
+## A · recuperado 0.896
+lectura: noasobladesentimientoacercadeltratamientodellegaldosinotodasatisfacionilosdescontentamientosquedixequeelauiaescritoentiendoquesonoerondelmismonegocioicomisiaqueeiquetodolodemasdizenqueestraestarmuacontento
+claro:   acercadelsentimientoacercadeltratamientodellegadotodasatisfacionilosdescontentamientosquedixequeelauiaescritoentiendaquesolofuerondelmismonegociosiiquedetodolodemasdizenqueamimeestarmuicontento
+grupo=valor: 38=∅  17e=no  10y=a  23e=so  30+=bla  6.=de  23.^=sen  24b=ti  16b=mi  3^=en  24e=to  10=a  7.v=cer  7+=ca  6.'=del  36+=tra  24+=ta  16b=mi  4^=en  24e=to  6.'=del  15.=le  1H=gal  6e=do  23b=si  17e=no  24e=to  6+=da  76*=satisfacion  28=i  15e==los  6.==des  7e^=con  24.^=ten  24+=ta  16b=mi  3^=en  24e==tos  21.=que  6b=di  27.=xe  21.=que  3'=el  10=a  25b=ui  9=a  3==es  3b=cri  24e=to  4^=en  24b=ti  3^=en  6e=do  21.=que  23e=so  17e=no  21=∅  3=e  22e^=ron  6.'=del  16b==mis  16e=mo  17.=ne  1te=go  7b=ci  18=o  28=i  7e=co  16b=mi  23b=si  18^=∅  10=a  21.=que  21=∅  3=e  28=i  21.=que  6:=∅  24e=to  6e=do  15e=lo  6.=de  16+==mas  6b=di  29.^=zen  21.=que  17==∅  3==es  36+=tra  4==es  24+v=tar  167=mu  9=a  7e^=con  24.^=ten  24e=to
+
+## B · recuperado 0.873
+lectura: aluirreidenapolesescriuiacercadelapraticaqueeldeandecalaorapropasoaparaquemeauiseseauiertadeloquesedeueazerenaquelamearespondidoqueleparesciaquedeuiasoprocurarsaberporuiadelcarddecomosiasuiaparadoaquelapraticaconedeanmeparescedegranpaseriafacilcosaqueelpapanogustasedequeelcarddecomoloenzendieseiquesicaseriaobligalleadeziroquenoseleacordauadetalpraticaoanegallaconloquaseponiaenpeligrodequeseperdieseestecaminoqueestaabiertoparanegociarporelqueamiiuizioletengoporelmassegurosegunloqueepodidoentenderdealguaspalasblasqueenrazondestomedizenqueadicoelpapaadetodoeloidelodemasquesemeaofrecidoeauisadoaluirreidenaplesiquandosurespaestauiniereseatenderaauerloqueenestosedeueazercomolomanda
+claro:   aluirreidenaplesescriuiacercadelaplaticaqueeldeandecalahorrapropusoaumdparaquemeauisasedeloquesedeueazerenaquelnegocioiiaduiertadeloqueaunquemearespondidoqueleparesciaquedeuiaioprocurarsaberporuiadelcardenaldecomosisusdauiapasadoaquellaplaticaconeldeanmeparescedegraninconuinientepuesseriafacilcosaqueelpapanogustasedequeelcarddecomoloentendieseiquequicaseriaobligalleadeziroquenoseleacordauadetalplaticaoanegallaconloqualseponiaenpeligrodequeseperdieseestecaminoqueagoraestaabiertoparanegociarporelqueamiiuizioletengoporelmassegurosegunloqueepodidoentenderdealgunaspalabrasqueenrazondestomedizenqueadichoelpapaidetodoelloidelodemasquesemeaoffrescidoeauisadoaluirreidenaplesiquandosurespuestatuuiereseattenderaauerloqueenestosedeueazercomoumlomanda
+grupo=valor: 10'=al  137*=uirrei  6.=de  17+=na  20e=po  15.==les  4==es  31:=cri  25b=ui  10=a  7.v=cer  7+.=ca  6.=de  15+=la  35+_=pra  24b=ti  7+=ca  21.=que  4'=el  6.=de  9^=an  6.=de  7+=ca  15+=la  12e=o  22+:=ra  35e=pro  20+=pa  23e=so  10=a  14s*=∅  20+=pa  22+=ra  21.=que  16.=me  10=a  25b=ui  23.=se  28.=se  10=a  6=∅  25b=ui  3v=er  24+=ta  6.=de  15e=lo  21.=que  23.=se  6.=de  25.=ue  12+=a  29.v=zer  3^=en  10=a  21.'=quel  sem=∅  9=a  67=∅  16.=me  12+=a  22.==res  20e^=pon  6b=di  6e=do  21.=que  15.=le  20+=pa  22.==res  7b=ci  9=a  21.=que  6.=de  25b=ui  9=a  28e=so  35e=pro  71=cu  22+v=rar  23+=sa  8.v=ber  20ev=por  25b=ui  9=a  6.'=del  89=card  6.=de  7e=co  16e=mo  23b=si  107*=∅  12+==as  25b=ui  9=a  20+=pa  22+:=ra  6e=do  10=a  21.=que  15+=la  35+_=pra  24b=ti  7+=ca  7e^=con  3=e  6.=de  9^=an  16.=me  20+=pa  22.==res  7.=ce  6.=de  34+^=gran  ral=∅  20+=pa  4=∅  23.=se  22b=ri  9=a  24=∅  ?=∅  con=facil  rasgo]=∅  7e=co  23+=sa  21.=que  3'=el  20+=pa  20+=pa  17e=no  1H==gus  24+=ta  23.=se  6.=de  21.=que  4'=el  89=card  6.=de  7e=co  16e=mo  15e=lo  3^=en  29.^=zen  6b=di  3=e  23.:=se  28=i  21.=que  23b=si  7+=ca  23.=se  22b=ri  9=a  18=o  30b_=bli  1H=gal  15.=le  10=a  6.=de  29bv=zir  18=o  21.=que  17e=no  23.=se  15.=le  10=a  7ev=cor  6+=da  25+=ua  6.=de  24+'=tal  35+_=pra  24b=ti  7+=ca  18=o  10=a  17.=ne  1H=gal  15+:=la  7e^=con  15e=lo  21+=qua  23.=se  20e=po  17b=ni  9=a  3^=en  20.=pe  15b=li  34e=gro  6.=de  21.=que  23.=se  20.v=per  6b=di  3=e  23.:=se  4==es  24.=te  7+=ca  16b=mi  17e=no  21.=que  42=∅  3==es  24+=ta  10=a  8b=bi  3v=er  24e=to  20+=pa  22+=ra  17.=ne  1te=go  7b=ci  9v=ar  20ev=por  3'=el  21.=que  10=a  16b=mi  141=iu  28=i  29b=zi  18=o  15.=le  24.^=ten  1te=go  20ev=por  4'=el  16+==mas  23.=se  117.=gu  22e=ro  23.=se  117^=gun  15e=lo  21.=que  12.=e  20e=po  6b=di  6e=do  3^=en  24.^=ten  6.v=der  6.=de  10'=al  117.=gu  12+==as  20+=pa  15+==las  30+==blas  21.=que  4^=en  22+=ra  29e^=zon  6.==des  24e=to  16.=me  6b=di  29.^=zen  21.=que  12+=a  6b=di  7e=co  8^=el  20+=pa  pt=pa  9=a  6.=de  24e=to  6e=do  3=e  15e=lo  28=i  6.=de  15e=lo  6.=de  16+==mas  21.=que  23.=se  16.=me  12+=a  18=o  33.:=fre  7b=ci  6e=do  ?=∅  ?=∅  12.=e  10=a  25b=ui  23+=sa  6e=do  9'=al  137*=uirrei  6.=de  17+=na  pe=p  15.==les  28=i  21+^=quan  6e=do  231=su  22.==res  ?=∅  20+=pa  3==es  24+=ta  25b=ui  17b=ni  3=e  22.=re  23.=se  10=a  ^=ten  6.=de  22+=ra  9=a  25.v=uer  15e=lo  21.=que  3^=en  3==es  24e=to  23.=se  6.=de  25.=ue  12+=a  29.v=zer  7e=co  16e=mo  14s*=∅  15e=lo  16+^=man  6+=da
+
+## C · recuperado 0.907
+lectura: ienloquetocaalresentimientopornomeparescequeaquetratardelopaeslaresolucionenlodelasiurisdecionesuaalpasoqueastaaandadoipresuponequeeresentimientoseadeazerauiendoprecedidoelcolponerselodelasiurisdicionesprimero
+claro:   ienloquetocaalresentimientoporagoranomeparescequeaiquetratardellopueslaresolucionenlodelasiurisdictionesuaalpasoqueastaaquiaandadoipresuponeumdqueelresentimientoseadeazerauiendoprecedidoelcomponerselodelasiurisdictionesprimero
+grupo=valor: 28=i  3^=en  15e=lo  21.=que  24e=to  7+=ca  9'=al  22.=re  23.^=sen  24b=ti  16b=mi  3^=en  24e=to  20ev=por  42=∅  17e=no  16.=me  20+=pa  22.==res  7.=ce  21.=que  10y=a  21.=que  36+=tra  24+v=tar  6.=de  15e:=lo  20+=pa  3==es  15+=la  62*=resolucion  4^=en  15e=lo  6.=de  15+==las  141=iu  22b==ris  6.=de  7b:=ci  18=o  17.==nes  25+=ua  9'=al  pt=pa  23e:=so  21.=que  12+==as  24+=ta  ss.=∅  12+=a  10^=an  6+=da  6e=do  28=i  35.=pre  231=su  20e=po  17.=ne  14s*=∅  21.=que  3=e  22.=re  23.^=sen  24b=ti  16b=mi  3^=en  24e=to  23.=se  12+=a  6.=de  12+=a  29.v=zer  12+=a  25b=ui  4^=en  6e=do  35.=pre  7.=ce  6b=di  6e=do  3'=el  7e'=col  20e=po  17.v=ner  23.=se  15e=lo  6.=de  15+==las  141=iu  22b==ris  6b=di  7b:=ci  18=o  17.==nes  38b=pri  16.=me  22e=ro
+
+## D · recuperado 0.822
+lectura: acoboboncolpanomeescriuiodesdelauilaqueauiadicoaqueestararadepersuadiraqueiziaseornadaaingalaterraiqueparablopodiaofreceraelsubsidioiqueelpapaleauiarespondidoqueeraportugalnoteniatantanecesidadeaiudaparalaornadaiqueotrauezqueseauiamouidoetapraticaauiaecoungranofrecimientoparaestaelpresaiquenabloconmucogustoenelanolesalioanadaenlodelsubsidio
+claro:   iacoboboncompanomeescriuiodesdelauillaqueauiadichoasusdqueestaerabuenaoccasiondepersuadiraumdqueizieseiornadaaingalaterraiqueparaellopodiaoffresceraumdelsubsidioiqueelpapaleauiarespondidoqueagoraqueumderareideportugalnoterniatantanecesidaddeaiudaparalaiornadaiqueotrauezqueseauiamouidoestaplaticasusdauiaechoungranoffrescimientoparaestaempresaiqueabloconmuchogustoenelloaunquenolesalioanadaenlodelsubsidio
+grupo=valor: 14+=a  7e=co  8e=bo  8e^=bon  7e'=col  pt=pa  17e:=no  16.=me  3==es  3b=cri  25b=ui  18=o  6.==des  6.=de  15+=la  25b=ui  15+=la  an=que  12+=a  25b=ui  9=a  6b=di  7e=co  10=a  107*=∅  21.=que  3==es  24+=ta  4=∅  22+=ra  79+=ra  num=∅  6.=de  20.v=per  231=su  9=a  6bv=dir  10=a  14s*=∅  21.=que  12b=i  29b=zi  9=a  23.:=se  14ev=or  17+=na  6+=da  9=a  bana=ingalaterra  28=i  21.=que  20+=pa  22+=ra  8=b  15e=lo  20e=po  6b=di  9=a  18=o  33.:=fre  7.v=cer  9=a  14s*=∅  4'=el  231=su  8=b  23b=si  6b=di  18=o  28=i  21.=que  4'=el  pt=pa  20+=pa  15.=le  12+=a  25b=ui  9=a  22.==res  20e^=pon  6b=di  6e=do  21.=que  42=∅  21=∅  14s*=∅  3=e  22+=ra  72*=portugal  17e=no  24.=te  17b=ni  9=a  24+^=tan  24+=ta  17.=ne  7.=ce  23b=si  6+=da  6=∅  6.=de  10y=a  7=iu  6+=da  20+=pa  22+:=ra  15+=la  14ev=or  17+=na  6+=da  28=i  21.=que  18=o  36+=tra  25.=ue  29=z  21.=que  23.=se  12+=a  25b=ui  9=a  16e=mo  25b=ui  6e=do  3=e  24+=ta  35+=pra  24b=ti  7+=ca  107*=∅  12+=a  25b=ui  9=a  12.=e  7e=co  25^=un  34+^=gran  18=o  33.:=fre  7b=ci  16b=mi  4^=en  24e=to  20+=pa  22+=ra  4==es  24+=ta  3'=el  35.=pre  23+=sa  28=i  21.=que  17+=na  30e_=blo  7e^=con  167=mu  7e=co  117==gus  24e=to  3^=en  3=e  15+=la  67=∅  17e=no  15.=le  23+=sa  15b=li  18=o  10=a  17+=na  6+=da  4^=en  15e=lo  6.'=del  231=su  8=b  23b=si  6b=di  18=o
+
+recuperado total 0.868
+grupos sin valor: 0 (0 tipos): 
+
+## tabla por piezas (valor: peso)
+vocal (marca de detrás) +: a:112, u:3, o:0, i:0
+vocal (marca de detrás) .: e:165, i:1, a:1, u:0
+vocal (marca de detrás) b: i:78, u:1, e:0
+vocal (marca de detrás) e: o:101, a:1, e:0, i:0
+vocal (marca de detrás) y: a:1, e:0
+final (marca de encima) ·: ∅:359, c:2, r:1, l:1
+final (marca de encima) ': l:7, m:2, ∅:0
+final (marca de encima) :: ∅:11, s:3
+final (marca de encima) =: s:26, ∅:1
+final (marca de encima) ^: n:25, ∅:0
+final (marca de encima) _: ∅:5
+final (marca de encima) v: r:22, ∅:0, rs:0
+arranque (número) 3: cr:2
+arranque (número) 6: d:79, ∅:0
+arranque (número) 7: c:35, ch:4, t:2, ∅:0
+arranque (número) 8: b:4
+arranque (número) 10: ∅:1, c:0, d:0
+arranque (número) 12: ∅:18, h:1, n:0, qu:0
+arranque (número) 14: ∅:2
+arranque (número) 15: l:33, ll:3, pl:1, ∅:0
+arranque (número) 16: m:26, ∅:1, qu:0
+arranque (número) 17: n:20, ∅:1, l:1, u:1
+arranque (número) 20: p:31, ∅:0
+arranque (número) 21: qu:36, d:1, ∅:0
+arranque (número) 22: r:26, s:1, rr:1, ∅:0
+arranque (número) 23: s:33, qu:1, ∅:1, c:0
+arranque (número) 24: t:44, ∅:0
+arranque (número) 25: u:20, t:1, s:0
+arranque (número) 27: x:1
+arranque (número) 28: s:1
+arranque (número) 29: z:8, t:1, ∅:1
+arranque (número) 30: bl:2, br:1, c:0, ∅:0
+arranque (número) 33: fr:3, r:0
+arranque (número) 34: gr:3
+arranque (número) 35: pr:5, pl:4, r:0
+arranque (número) 36: tr:3, m:0, ∅:0, r:0
+arranque (número) 38: pr:1
+arranque (número) 79: r:0
+
+## grupos leídos enteros (palabras, sin marca de detrás)
+10=a
+10'=al
+107*=∅
+10^=an
+117.=gu
+117==gus
+117^=gun
+137*=uirrei
+141=iu
+14s*=∅
+167=mu
+17==∅
+18=o
+18^=∅
+1H=gal
+1H==gus
+1te=go
+21=∅
+231=su
+24=∅
+25^=un
+28=i
+29=z
+3=e
+3'=el
+31:=cri
+38=∅
+3==es
+3^=en
+3v=er
+4=∅
+4'=el
+42=∅
+4==es
+4^=en
+6=∅
+62*=resolucion
+67=∅
+6:=∅
+7=iu
+71=cu
+72*=portugal
+76*=satisfacion
+8=b
+89=card
+8^=el
+9=a
+9'=al
+9^=an
+9v=ar
+?=∅
+^=ten
+an=que
+bana=ingalaterra
+con=facil
+num=∅
+pe=p
+pt=pa
+ral=∅
+rasgo]=∅
+sem=∅
+ss.=∅

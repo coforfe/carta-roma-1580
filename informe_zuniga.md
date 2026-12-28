@@ -15,6 +15,9 @@ CC BY 4.0).
   1524 letras legibles). Un solo lector; reglas en `analisis/protocolo_transcripcion_v1.md`.
 - **El descifrado de 37r-37v cubre los dos bloques de cifra (inferido):** acaba con la misma marca «ǂ» que la cifra de 38r, y da 2,1
   letras por grupo (con solo 36v serían 3,9), lo que cabe en una cifra por sílabas.
+- **Autor y fecha (comprobado en 38v y en el sobrescrito, que se ve por transparencia en 39r):** firma «Don Álvaro de Borja»;
+  sobrescrito «Roma. A Su Mag.d. El Marq.s de Alcañizes, 3 de 8bre 1580. Rec.da en Badajoz a 6 de 9bre». Inferido: Álvaro de Borja,
+  marqués de Alcañices, enviado por Felipe II a Roma en 1580 a dar la obediencia por Portugal («y a darle la obediencia…», 38v).
 - **Asunto del pasaje cifrado (del descifrado de la época):** el legado y las jurisdicciones; la plática del deán de Calahorra con el
   virrey de Nápoles; el subsidio y una jornada a Inglaterra que Jacobo Boncompagni dijo haber propuesto al papa, ahora que Felipe II
   era rey de Portugal.
@@ -95,4 +98,12 @@ claro de la época, con controles (tablas barajadas, *Quijote* cifrado), siguien
 - Varios números siguen inseguros (3, 12, 21, 25, 28 salen sin consonante; 35 y 38 salen los dos «pr»).
 - Las palabras enteras (137*, 107*, 14s*…) solo se conocen si salen en el entrenamiento.
 - La carta ya tiene su descifrado de la época: lo nuevo es la clave reconstruida, no el contenido.
+
+## Edición (después de las pruebas, 2026-12-28)
+
+- `analisis/edicion_1580_v2.py` con `analisis/alinear_piezas_v2.py` (copia del alineador sellado con «qu», «gu» y la «v» como
+  arranques; el sellado no se toca). Tabla de los cuatro tramos; lectura literal de la clave en `resultados/edicion_v2.txt`.
+- **Recupera 0,868 del descifrado de la época** (A 0,896; B 0,873; C 0,907; D 0,822). Todo grupo tiene valor.
+- Cotejo letra a letra: las diferencias son sobre todo palabras que la cifra escribe con un grupo propio que sale una sola vez
+  (umd, susd, agora, aunque) y confusiones r/l y l/m en marcas de encima pequeñas (inferido: lectura dudosa de la marca).
 

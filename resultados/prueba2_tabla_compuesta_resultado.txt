@@ -1,0 +1,7 @@
+prueba 2 · comprobar · semilla 20350002
+  D: lectura: ·coboboncolpanomeescriiodesdelaila·aidicoaeestaesra··depersudiraeizise·nada·iepara·lopodiofrecersu·sidioiepapaleairespondidoeelra·notenitantanecesidadeca·daparala·nadaieotrae·eseaimoidoeltapraticaaieco·granofrecimientoparaestapresaienabloconmuico·toenellanolesalioanadaenlodelsu·sidio
+  D: claro:   iacoboboncompanomeescriuiodesdelauillaqueauiadichoasusdqueestaerabuenaoccasiondepersuadiraumdqueizieseiornadaaingalaterraiqueparaellopodiaoffresceraumdelsubsidioiqueelpapaleauiarespondidoqueagoraqueumderareideportugalnoterniatantanecesidaddeaiudaparalaiornadaiqueotrauezqueseauiamouidoestaplaticasusdauiaechoungranoffrescimientoparaestaempresaiqueabloconmuchogustoenelloaunquenolesalioanadaenlodelsubsidio
+recuperado 0.595; barajadas p95 0.146, p99 0.165; p = 0.0050
+P1 (supera el p99 de las barajadas): se cumple
+P2 (llega a 0.562): se cumple
+refuta (≤ p95 de las barajadas): no

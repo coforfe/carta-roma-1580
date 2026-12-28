@@ -32,22 +32,7 @@ CC BY 4.0).
 
 ## Pruebas preparadas
 
-**Prueba 2 · tabla sacada de la propia carta, comprobada en el tramo D (en calibración, sin sellar, 2026-12-28).**
-- Tramos (`analisis/partir_tramos.py`, solo por longitudes): la cifra se corta en sus «!»; el claro, en sus párrafos.
-  A = 96 grupos, B = 335, C = 97 (entrenamiento) y D = 179 (apartado: «Jacobo Boncompagni…» hasta «…subsidio»).
-- **Grupo a grupo** (`analisis/prueba_tabla_propia.py`, alineador de Gondomar adaptado), descartado:
-  - dejando un tramo fuera recupera 0,207 (barajadas, p99 0,192);
-  - el control positivo no supera a las barajadas (`resultados/prueba2_tabla_propia_calibracion.txt`).
-- **Visto en la alineación del tramo A (entrenamiento):** cada grupo se compone de tres piezas.
-  - El número da la consonante: 24 t, 16 m, 15 l, 6 d, 7 c.
-  - La marca de detrás da la vocal: + a, punto e, b i, cola o.
-  - La marca de encima da la consonante final: ^ n, = s, v r.
-  - Ejemplos: «sentimiento» = 23.^ 24b 16b 3^ 24e; «tratamiento» = 36+ 24+ 16b 4^ 24e.
-- **Por piezas** (`analisis/prueba_tabla_compuesta.py`, `analisis/alinear_piezas.py`):
-  - dejando un tramo fuera, 0,337 (barajadas, p99 0,144); está en `resultados/prueba2_tabla_compuesta_calibracion_borrador1.txt`;
-  - pero el control positivo estaba mal construido (0,025), y el EM por piezas cae en soluciones con casi todo «e».
-- Problema probable: el claro de B tiene huecos ([?]) que el alineador no puede saltar en mitad de un tramo. Sin resolver.
-- No se ha mirado D con ninguna tabla.
+Ninguna. (Las pruebas 1 y 2 ya están hechas: ver «Pruebas».)
 claro de la época, con controles (tablas barajadas, *Quijote* cifrado), siguiendo el método de las cartas hermanas.
 
 ## Pruebas
@@ -77,3 +62,37 @@ claro de la época, con controles (tablas barajadas, *Quijote* cifrado), siguien
 - Conclusión: **la clave de 1573 no lee esta carta.** La pequeña ventaja sobre las barajadas no es una lectura.
 - Inferido: esa ventaja puede venir de que las marcas de vocal se escriben de forma parecida, sin que los números valgan lo mismo.
 - Siguiente paso natural: sacar la tabla de esta misma carta alineando la cifra con su descifrado. Se aparta antes una parte sin mirar.
+
+### Prueba 2 · tabla por piezas sacada de la propia carta, en el tramo apartado (2026-12-28)
+
+- **Scripts:** `analisis/prueba_tabla_compuesta.py`, `analisis/alinear_piezas.py`, `analisis/alinear_pares.py`, `analisis/partir_tramos.py`.
+- **Semilla:** 20350002.
+- **Orden:** tramos (d4fb599) → aligner por piezas y calibración (commit anterior a b53043b) → predicción sellada (b53043b) → comprobar.
+- **Resultados:** `resultados/prueba2_tabla_compuesta_calibracion.txt`, `resultados/prueba2_tabla_compuesta_resultado.txt`
+  (borradores descartados: `prueba2_tabla_propia_calibracion.txt`, `prueba2_tabla_compuesta_calibracion_borrador1.txt`).
+- **Predicción sellada:** commit b53043b.
+
+**Antes de mirar.**
+- Tramos, cortados solo por longitudes: A, B y C para entrenar (528 grupos); D apartado (179 grupos, de «Jacobo Boncompagni…» a
+  «…subsidio»).
+- Lo visto en el entrenamiento: cada grupo = número (consonante de arranque) + marca de detrás (vocal) + marca de encima (final).
+- El alineador aprende esas piezas por EM. Puede saltar 1-3 palabras del claro en mitad de un tramo, por los huecos [?].
+- Calibración: dejando un tramo fuera, 0,662 (barajadas, p99 0,137); control positivo con el *Quijote*, 0,624 (p99 0,118).
+- P1: en D, superar el p99 de 200 lecturas con las piezas barajadas. P2: llegar a 0,562. Refuta: quedar en el p95 o por debajo.
+
+**Resultado (comprobado).**
+- En D la tabla recupera **0,595** de las letras del descifrado de la época. Barajadas: p95 0,146, p99 0,165; p = 0,005.
+- **P1 y P2 se cumplen.**
+- La lectura de D sale casi corrida: «…coboboncolpanomeescriiodesdelaila·aidicoa…eelpapaleairespondido…tantanecesidadeca·daparala·nada…
+  ofrecimientoparaestapresa…nolesalioanadaenlodelsu·sidio».
+
+**Límite.**
+- Un solo lector transcribió la cifra y el claro.
+- La tabla de entrenamiento es esta (inferido de A-C; comprobado que lee D):
+  - vocales: cola = o, + = a, punto = e, b = i;
+  - finales: ^ = n, v = r, ' = l, = = s;
+  - arranques: 6 d, 7 c, 8 b, 10 c, 15 l, 16 m, 17 n, 20 p, 22 r, 23 s, 24 t, 29 z, 36 tr…
+- Varios números siguen inseguros (3, 12, 21, 25, 28 salen sin consonante; 35 y 38 salen los dos «pr»).
+- Las palabras enteras (137*, 107*, 14s*…) solo se conocen si salen en el entrenamiento.
+- La carta ya tiene su descifrado de la época: lo nuevo es la clave reconstruida, no el contenido.
+

@@ -32,7 +32,14 @@ CC BY 4.0).
 
 ## Pruebas preparadas
 
-Ninguna escrita todavía. La primera será aplicar sin tocar la clave sellada de Roma 1573 a una parte apartada de la cifra y compararla con el
+**Prueba 1 · la clave sellada de Roma 1573, sin tocar (preparada y sellada el 2026-12-28, sin hacer).**
+- Script `analisis/prueba_clave_1573.py` (semilla 20350001); clave copiada sin cambios de CartaRoma1573 (`analisis/tabla_roma_1573.py`).
+- Paso de notación decidido por la forma del trazo antes de aplicar la clave: + → e; punto → i (el palito de 1573); cola e/s → a;
+  lazo b → o; rasgo ' → u; ^, v, = y _ se quitan (lo más favorable a la clave). Los grupos sin valor en 1573 se saltan.
+- Medida: «recuperado» frente al descifrado de la época (37r-37v). Control positivo (Quijote cifrado con la clave de 1573 y un 4 % de
+  grupos cambiados): 0,970; sus barajadas, p99 0,149. Control negativo: 200 tablas barajadas.
+- Predicción sellada en el commit c929bf3: P1, supera el p99 de las barajadas; P2, llega a 0,485; refuta, ≤ p95.
+- Esperado (inferido antes de mirar): refutada, porque esta cifra usa números del 23 al 38 y más, que la clave de 1573 no tiene.
 claro de la época, con controles (tablas barajadas, *Quijote* cifrado), siguiendo el método de las cartas hermanas.
 
 ## Pruebas

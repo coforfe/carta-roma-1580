@@ -8,7 +8,7 @@
 > - **Key reconstructed and tested**, with the prediction sealed before looking: the piece-wise system drawn from three paragraphs
 >   reads the fourth, held out, recovering 59.5 % of its letters (shuffled tables, 16.5 % at most).
 > - **The letter already has its period decipherment**, on a separate sheet. What is new is the key and the system, not the content.
-> - We have found no earlier reading of this key. Notice on Cyphersolver: [notice 4779](https://github.com/dbourdeau/cyphersolver/issues/4779).
+> - We have found no earlier reading of this key. Notice on Cyphersolver: [notice 4779](https://github.com/dbourdeau/cyphersolver/issues/4779); entry [`targets/alcanices1580`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580).
 >   **Still needed:** review by an expert.
 
 **Go to:** [Context and people](#historical-context-and-people) · [What it says](#what-it-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) ·
@@ -34,7 +34,8 @@ España, MSS/18181, viewer image 41, CC BY 4.0; cropped.*
 ### What we know
 
 - **Who and when** (checked on the photo): signature «Don Álvaro de Borja»; the endorsement reads «Roma. A Su Mag.d. El Marq.s de
-  Alcañizes, 3 de 8bre 1580. Rec.da en Badajoz a 6 de 9bre».
+  Alcañizes, 3 de 8bre 1580. Rec.da en Badajoz a 6 de 9bre». The letter ends «de Roma a 3 de Oct.e 1580», with a single figure; the
+  stroke above it is a flourish, like the one over «30 de Agosto» on f. 36r.
 - **The period decipherment covers both cipher pages** (inferred): it ends with the same «ǂ» mark that closes the cipher on f. 38r,
   and its 1,524 letters give 2.1 letters per cipher group.
 - **Each group is made of three pieces** (checked in the tests): a **number** for the consonant that opens the syllable, a **mark
@@ -46,7 +47,6 @@ España, MSS/18181, viewer image 41, CC BY 4.0; cropped.*
 
 - **The rare values.** Numbers seen only a few times (3, 8, 27, 30, 33-38) and whole words seen only once are uncertain.
 - **How much the transcription errs.** It was made by a single reader, a Claude model.
-- **The exact day.** The endorsement says 3 October; in the letter's date line the day is hard to read (3 or 23?).
 
 <!-- contexto -->
 ## Historical context and people

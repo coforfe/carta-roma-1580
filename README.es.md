@@ -8,7 +8,7 @@
 > - **Clave reconstruida y probada**, con la predicción sellada antes de mirar: el sistema por piezas que sacamos de tres párrafos lee
 >   el cuarto, apartado, con el 59,5 % de sus letras (tablas barajadas, 16,5 % como mucho).
 > - **La carta ya tiene su descifrado de la época**, en hoja aparte. Lo nuevo es la clave y el sistema, no el contenido.
-> - No hemos encontrado ninguna lectura anterior de esta clave. Aviso en Cyphersolver: [aviso 4779](https://github.com/dbourdeau/cyphersolver/issues/4779).
+> - No hemos encontrado ninguna lectura anterior de esta clave. Aviso en Cyphersolver: [aviso 4779](https://github.com/dbourdeau/cyphersolver/issues/4779); ficha [`targets/alcanices1580`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580).
 >   **Falta** que lo revise una persona experta.
 
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dice](#qué-dice-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·
@@ -34,7 +34,8 @@ Nacional de España, MSS/18181, imagen 41 del visor, CC BY 4.0; recortada.*
 ### Lo que sabemos
 
 - **Quién y cuándo** (comprobado en la foto): firma «Don Álvaro de Borja»; el sobrescrito dice «Roma. A Su Mag.d. El Marq.s de
-  Alcañizes, 3 de 8bre 1580. Rec.da en Badajoz a 6 de 9bre».
+  Alcañizes, 3 de 8bre 1580. Rec.da en Badajoz a 6 de 9bre». La carta acaba «de Roma a 3 de Oct.e 1580», con una sola cifra; el
+  trazo de encima es un adorno, como el del «30 de Agosto» de la h. 36r.
 - **El descifrado de la época cubre las dos páginas de cifra** (inferido): acaba con la misma marca «ǂ» que cierra la cifra de 38r, y
   sus 1524 letras dan 2,1 letras por grupo de cifra.
 - **Cada grupo se compone de tres piezas** (comprobado en las pruebas): un **número** para la consonante con que empieza la sílaba, una
@@ -47,7 +48,6 @@ Nacional de España, MSS/18181, imagen 41 del visor, CC BY 4.0; recortada.*
 - **Los valores raros.** Los números que salen pocas veces (3, 8, 27, 30, 33-38) y las palabras enteras vistas una sola vez son
   inseguros.
 - **Cuánto falla la transcripción.** La hizo un solo lector, un modelo de Claude.
-- **El día exacto.** El sobrescrito dice 3 de octubre; en la línea de fecha de la carta el día se lee mal (¿3 o 23?).
 
 <!-- contexto -->
 ## Contexto histórico y personajes

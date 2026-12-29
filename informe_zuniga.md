@@ -21,9 +21,10 @@ CC BY 4.0).
 - **Asunto del pasaje cifrado (del descifrado de la época):** el legado y las jurisdicciones; la plática del deán de Calahorra con el
   virrey de Nápoles; el subsidio y una jornada a Inglaterra que Jacobo Boncompagni dijo haber propuesto al papa, ahora que Felipe II
   era rey de Portugal.
-- **Fecha (comprobado en la imagen descargada):** «de Roma a [día] de Oct.e 1580»; el día parece 23 o 3 (NO VERIFICADO).
-- **Firma:** «… de Borja» bajo «besa los pies de V. Mag. su menor criado» (comprobado); el nombre de pila, sin leer (¿Juan?,
-  NO VERIFICADO). Quién era este Borja en Roma en 1580 está por mirar.
+- **Fecha (comprobado en la imagen descargada, revisado el 2026-12-29):** «de Roma a 3 de Oct.e 1580», una sola cifra; el trazo de
+  encima es un adorno, como el del «30 de Agosto» de la h. 36r (imagen 40). Coincide con el sobrescrito («3 de 8bre»).
+- **Firma:** «Don Álvaro de Borja» bajo «besa los pies de V. Mag. su menor criado» (comprobado; ver arriba: es el marqués de
+  Alcañices, inferido).
 - **El sobrescrito de la imagen 40 (izda.)** es de la carta anterior: «Roma. A Su Mag.d. Fran.co de Vera a 19 de 7bre 1580».
 - **Sistema a la vista (inferido):** número seguido de una marca (+, punto, «e», «ð»…), del mismo tipo que la cifra de Roma de 1573
   (número = consonante, marca = vocal). Que sea la misma tabla está por probar.

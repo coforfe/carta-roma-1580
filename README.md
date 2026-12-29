@@ -2,7 +2,7 @@
 
 **English** · [Español](README.es.md)
 
-**Part of the series [Letters in cipher, 1524-1690](https://github.com/coforfe/cartas-cifradas#carta-1580).**
+**Part of the series [Letters in cipher, 1523-1690](https://github.com/coforfe/cartas-cifradas#carta-1580).**
 
 > **Status:**
 > - **Key reconstructed and tested**, with the prediction sealed before looking: the piece-wise system drawn from three paragraphs

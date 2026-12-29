@@ -2,7 +2,7 @@
 
 [English](README.md) · **Español**
 
-**Parte de la serie [Cartas en clave, 1524-1687](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1580).**
+**Parte de la serie [Cartas en clave, 1524-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1580).**
 
 > **Estado:**
 > - **Clave reconstruida y probada**, con la predicción sellada antes de mirar: el sistema por piezas que sacamos de tres párrafos lee

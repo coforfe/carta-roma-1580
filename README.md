@@ -11,13 +11,15 @@
 > - We have found no earlier reading of this key. Notice on Cyphersolver: [notice 4779](https://github.com/dbourdeau/cyphersolver/issues/4779); entry [`targets/alcanices1580`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580).
 >   **Still needed:** review by an expert.
 
+**The whole letter, with notes:** [English](lectura_carta_1580.en.md) · [español](lectura_carta_1580.md)
+
 **Go to:** [Context and people](#historical-context-and-people) · [What it says](#what-it-says-in-spanish-and-english) · [The key and the system](#the-key-and-the-cipher-system) ·
 [Recent changes](#recent-changes-and-conclusions) · [Tests](#all-tests-in-order) · [Limits](#limits) ·
 [Reproduce it](#how-to-reproduce-it)
 
 ## Executive summary
 
-*Last updated: 28 December 2026.*
+*Last updated: 29 December 2026.*
 
 In the autumn of 1580 don **Álvaro de Borja, Marquis of Alcañices**, wrote from Rome to Philip II a letter with two pages in cipher.
 It is kept at the Biblioteca Nacional de España, in the volume *Cartas dirigidas a Felipe II por diferentes personas* (MSS/18181,
@@ -65,7 +67,7 @@ España, MSS/18181, viewer image 41, CC BY 4.0; cropped.*
 
 - *Writer:* don **Álvaro de Borja, Marquis of Alcañices**, in Rome on Philip II's business (signature and endorsement).
 - *Recipient:* **[Philip II](https://en.wikipedia.org/wiki/Philip_II_of_Spain)**.
-- *Mentioned:* **[Gregory XIII](https://en.wikipedia.org/wiki/Pope_Gregory_XIII)**; his son **[Giacomo Boncompagni](https://en.wikipedia.org/wiki/Giacomo_Boncompagni)**; the Viceroy of Naples (by the date, Juan de Zúñiga; inferred); the Dean of Calahorra, author of a proposal the King had ordered to be studied; the Cardinal of Como; the legate (NOT VERIFIED who he was); and, in the plain part, Ruy Gómez de Silva, Portugal's ambassador in Rome, who came to take his leave before going to kiss the King's hand.
+- *Mentioned:* **[Gregory XIII](https://en.wikipedia.org/wiki/Pope_Gregory_XIII)**; his son **[Giacomo Boncompagni](https://en.wikipedia.org/wiki/Giacomo_Boncompagni)**; the Viceroy of Naples (by the date, Juan de Zúñiga; inferred); the Dean of Calahorra, author of a proposal the King had ordered to be studied; the Cardinal of Como; the legate (NOT VERIFIED who he was); and, in the plain part, **[Juan (João) Gómez de Silva](https://fuggerzeitungen.univie.ac.at/en/personen/gomes-da-silva-joao)**, Portugal's ambassador in Rome, who came to take his leave before going to kiss the King's hand; his kinsman **[Ruy Gómez de Silva](https://en.wikipedia.org/wiki/Ruy_G%C3%B3mez_de_Silva,_1st_Prince_of_%C3%89boli)**, Prince of Éboli, already dead; and **[Don António](https://en.wikipedia.org/wiki/Ant%C3%B3nio,_Prior_of_Crato)**, Prior of Crato, the other claimant to the crown of Portugal.
 
 *Each name leads to a biography, almost always on Wikipedia, and each portrait to its original. Names without a link are people for whom we have not found a biography we can be sure of.*
 
@@ -81,7 +83,11 @@ The portraits come from [Wikimedia Commons](https://commons.wikimedia.org/), cro
 
 ## What it says, in Spanish and English
 
-Summary of the period decipherment (ff. 37r-37v), which the reconstructed key reads at 87 %:
+**The part in clear** (f. 36r, end of 38r, and 38v). Alcañices rejoices at the victory of Lisbon and says that the Pope was at the Villa and he himself in
+bed, with gout and fever: someone else had to deal with the Pope. At the end he commends the ambassador of Portugal, Juan Gómez de Silva, who is going
+to give the King his obedience and never would listen to Don António, the other claimant.
+
+**The part in cipher.** Summary of the period decipherment (ff. 37r-37v), which the reconstructed key reads at 87 %:
 
 - **The legate.** There was «toda satisfación» about the treatment of the legate. The complaints that had been written about were
   only over the business itself, and as to the rest they say he is very pleased.
@@ -136,9 +142,23 @@ The full table, with the weight of each value, is in [`resultados/edicion_v2.txt
 
 ## Recent changes and conclusions
 
+### The whole letter, and a name corrected · 29 December 2026
+
+![Two crops of the letter's handwriting: above, «Juo Gomez de Silua que es el que aqui residia por Embaxor de Portugal»; below, «es de los mas cercanos deudos que Ruy gomez dexo en Portu-»](docs/img/carta_1580_embajador.jpg)
+
+*The two names, on f. 38r and f. 38v: the first letter is not the same. Photo: Biblioteca Nacional de España, MSS/18181, viewer images 42 and 43, CC BY 4.0;
+cropped.*
+
+- **The parts in clear are now copied in full** (f. 36r, end of 38r, and 38v); they were missing. With them the letter can be read straight through, in
+  Spanish and English: [reading](lectura_carta_1580.en.md).
+- **We correct the name of the ambassador of Portugal.** He is not Ruy Gómez de Silva but Juan (João) Gómez de Silva. Ruy Gómez is the kinsman the letter
+  names later.
+- **We correct something else in the report.** The one who is going to give the King his obedience is that ambassador, not Alcañices.
+- The opening in clear explains a phrase in the cipher: Giacomo Boncompagni writes «desde la villa», from the Villa, because the Pope was there.
+
 ### The key of the 1580 letter is reconstructed: three paragraphs are enough to read the fourth · 28 December 2026
 
-![Lines of numbers with marks, closed with a line and the «ǂ» mark; below, in ordinary handwriting, «Ruy Gómez de Silva que aquí residía por embaxador»](docs/img/carta_1580_fin_cifra.jpg)
+![Lines of numbers with marks, closed with a line and the «ǂ» mark; below, in ordinary handwriting, «Juo Gomez de Silua que es el que aqui residia por Embaxor»](docs/img/carta_1580_fin_cifra.jpg)
 
 *End of the cipher on f. 38r, closed with the «ǂ» mark; the letter goes on in plain text below. Photo: Biblioteca Nacional de España,
 MSS/18181, viewer image 42, CC BY 4.0; cropped.*

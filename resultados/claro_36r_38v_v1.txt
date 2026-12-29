@@ -1,0 +1,55 @@
+# Partes en claro de la carta de Roma de 1580 (BNE MSS/18181): h. 36r (imagen 40 dcha.), final de 38r (imagen 42 dcha.) y 38v (imagen 43 izda.).
+# Transcripción v1, un lector (Claude), 2026-12-29, renglón a renglón. Grafía, acentos y puntuación de la carta; u y v, i y j como están.
+# Entre [ ], lo que se desarrolla de una abreviatura (M[agesta]d) o lo que tapa el margen. (?) = lectura dudosa. Las palabras pegadas se separan.
+# Los renglones de números que se ven del revés en 36r y 38v son la tinta del otro lado: no se copian.
+E 36r S. C. R. M[agesta]d
+G 36r Beso los pies de V. M[agesta]d por la m[e]r[ce]d y fauor grande q[ue]
+G 36r recebi con la carta de 30 de Agosto, pues por ella entendi
+G 36r la felicissima vitoria de Lisboa, y remate dessa Jornada,
+G 36r y por que en aquella sazon estaua el Papa en la Vila,
+G 36r y yo tres dias auia en la cama con la gota y calentura,
+G 36r no fue posible hazer con su S[antida]d los officios que V. M[agesta]d
+G 36r me mandaua, y assi fue forçosso que los hiziesse Bre-
+G 36r zeño a quien me remito en este particular, assegurando
+G 36r á V. M[agesta]d de que su S[antida]d se ha muy de veras holgado
+G 36r de ver ya concluyda esta empresa, y á V. M[agesta]d con
+G 36r aquella Corona, y aunque deue de estimalla en mucho
+G 36r por ser de tanta Importancia y tan vezina á los demas
+G 36r Reynos suyos, no deue V. M[agesta]d tener en menos el gran
+G 36r renombre y opinion que ha ganado aun con los desafi-
+G 36r cionados á su real serui[ci]o confesando todos la Christi-
+G 36r andad grande con que se ha procedido, y la sagacidad
+G 36r y prudencia con que se ha negociado, y el valor con que
+G 36r se ha executado quando parescio que conuenia mostralle,
+G 36r y assi en lo que resta se espera, que lo dexara
+G 36r V. M[agesta]d tan assentado, como cosa hecha de su mano,
+# Aquí empieza la cifra (h. 36v y 38r): resultados/cifra_v1.txt; su descifrado de la época (h. 37), en resultados/claro_v1.txt.
+G 38r Juo Gomez de Silua que es el que aqui residia por Embax[ad]or
+G 38r de Portugal me vino á ver estos dias y a despedirse, el
+G 38r qual como á V. M[agesta]d tengo scripto, va á besalle la mano
+G 38v y a darle la obediencia y cuenta del estado de los negocios
+G 38v que estauan á su cargo, y aunque yo dessee y le pedi vna
+G 38v Instruc[i]on dellos para que si en el entretanto se offrezcia aqui
+G 38v algo, se tuuiesse alguna luz de las cosas de aquel Rey[n]o, no se
+G 38v atreuio a hazello sin orden de V. M[agesta]d, es hombre cuerdo y de
+G 38v serui[ci]o y en las cosas de don Antonio se ha portado como caualler[o]
+G 38v honrrado y con gran entereza, sin Jamas auer querido dar oydo[s](?)
+G 38v a sus pretensiones, hablando en ellas con mucha libertad y
+G 38v verdad, y sin tener respecto a que se crio en casa del Infant[e]
+G 38v don Luys, por lo qual meresce que V. M[agesta]d vse con el de su
+G 38v acostumbrada benignidad, pues demas de lo que tengo dicho
+G 38v es de los mas cercanos deudos que Ruy gomez dexo en Portu-
+G 38v gal, g[uar]de N[uestro] S[eñ]or y ensalce la S. C. R. persona de
+G 38v V. M[agesta]d y sus Reynos y señorios como la Christiandad
+G 38v ha menester y los vassallos y criados de V. M[agesta]d dessea-
+G 38v mos, de Roma á 3. de Oct[ubr]e 1580,
+# De otra mano, la del remitente:
+F 38v S. C. R.(?) M.
+F 38v beso los pies de v mag[esta]d
+F 38v su menor criado
+F 38v don aluaro
+F 38v de borja
+# En 39r, por transparencia (dirección y nota de la secretaría):
+D 39v A la S. C. R. M[agesta]d del Rey n[uest]ro S[eñ]or
+D 39v En manos de don Ju[an] de Idiaquez(?)
+N 39v Roma. A su M[agesta]d. El Marq[ué]s de Alcañizes 3 de 8bre 1580. Rec[ibi]da en Badajoz a 6 de 9bre

@@ -17,13 +17,18 @@ CC BY 4.0).
   letras por grupo (con solo 36v serían 3,9), lo que cabe en una cifra por sílabas.
 - **Autor y fecha (comprobado en 38v y en el sobrescrito, que se ve por transparencia en 39r):** firma «Don Álvaro de Borja»;
   sobrescrito «Roma. A Su Mag.d. El Marq.s de Alcañizes, 3 de 8bre 1580. Rec.da en Badajoz a 6 de 9bre». Inferido: Álvaro de Borja,
-  marqués de Alcañices, enviado por Felipe II a Roma en 1580 a dar la obediencia por Portugal («y a darle la obediencia…», 38v).
+  marqués de Alcañices, en Roma por encargo de Felipe II. **Corregido el 2026-12-29:** decíamos que había ido a dar la obediencia por
+  Portugal; leída entera la 38v, quien va «a besalle la mano y a darle la obediencia» al Rey es el embajador portugués.
+- **Partes en claro copiadas enteras el 2026-12-29** (36r, 20 renglones; final de 38r, 3; 38v, 16, más la firma): `resultados/claro_36r_38v_v1.txt`.
+  La carta seguida, con notas, en `lectura_carta_1580.md`. El embajador de Portugal es «Juo Gomez de Silua» (João Gomes da Silva), no Ruy Gómez de
+  Silva, como decían los README: la J es la de «Jornada», y la R de «Ruy gomez», de la misma mano, es otra. Que Ruy Gómez sea
+  el príncipe de Éboli es inferido.
 - **Asunto del pasaje cifrado (del descifrado de la época):** el legado y las jurisdicciones; la plática del deán de Calahorra con el
   virrey de Nápoles; el subsidio y una jornada a Inglaterra que Jacobo Boncompagni dijo haber propuesto al papa, ahora que Felipe II
   era rey de Portugal.
 - **Fecha (comprobado en la imagen descargada, revisado el 2026-12-29):** «de Roma a 3 de Oct.e 1580», una sola cifra; el trazo de
   encima es un adorno, como el del «30 de Agosto» de la h. 36r (imagen 40). Coincide con el sobrescrito («3 de 8bre»).
-- **Firma:** «Don Álvaro de Borja» bajo «besa los pies de V. Mag. su menor criado» (comprobado; ver arriba: es el marqués de
+- **Firma:** «Don Álvaro de Borja» bajo «beso los pies de v magd su menor criado» (comprobado; ver arriba: es el marqués de
   Alcañices, inferido).
 - **El sobrescrito de la imagen 40 (izda.)** es de la carta anterior: «Roma. A Su Mag.d. Fran.co de Vera a 19 de 7bre 1580».
 - **Sistema a la vista (inferido):** número seguido de una marca (+, punto, «e», «ð»…), del mismo tipo que la cifra de Roma de 1573

@@ -11,13 +11,15 @@
 > - No hemos encontrado ninguna lectura anterior de esta clave. Aviso en Cyphersolver: [aviso 4779](https://github.com/dbourdeau/cyphersolver/issues/4779); ficha [`targets/alcanices1580`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580).
 >   **Falta** que lo revise una persona experta.
 
+**La carta entera, comentada:** [español](lectura_carta_1580.md) · [English](lectura_carta_1580.en.md)
+
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dice](#qué-dice-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) ·
 [Cambios recientes](#cambios-recientes-y-conclusiones) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) ·
 [Reproducirlo](#cómo-reproducirlo)
 
 ## Resumen ejecutivo
 
-*Última actualización: 28 de diciembre de 2026.*
+*Última actualización: 29 de diciembre de 2026.*
 
 En el otoño de 1580 don **Álvaro de Borja, marqués de Alcañices**, escribió desde Roma a Felipe II una carta con dos páginas en cifra.
 Se conserva en la Biblioteca Nacional de España, en el tomo de *Cartas dirigidas a Felipe II por diferentes personas* (MSS/18181,
@@ -66,7 +68,7 @@ Nacional de España, MSS/18181, imagen 41 del visor, CC BY 4.0; recortada.*
 
 - *Escribe:* don **Álvaro de Borja, marqués de Alcañices**, en Roma por encargo de Felipe II (firma y sobrescrito).
 - *Recibe:* **[Felipe II](https://es.wikipedia.org/wiki/Felipe_II_de_Espa%C3%B1a)**.
-- *Se menciona a:* **[Gregorio XIII](https://es.wikipedia.org/wiki/Gregorio_XIII)**; su hijo **[Jacobo Boncompagni](https://es.wikipedia.org/wiki/Giacomo_Boncompagni)**; el virrey de Nápoles (por la fecha, Juan de Zúñiga; inferido); el deán de Calahorra, autor de una propuesta que el Rey había mandado estudiar; el cardenal de Como; el legado (NO VERIFICADO de quién se trata); y, en la parte en claro, Ruy Gómez de Silva, embajador de Portugal en Roma, que fue a despedirse antes de ir a besar la mano al Rey.
+- *Se menciona a:* **[Gregorio XIII](https://es.wikipedia.org/wiki/Gregorio_XIII)**; su hijo **[Jacobo Boncompagni](https://es.wikipedia.org/wiki/Giacomo_Boncompagni)**; el virrey de Nápoles (por la fecha, Juan de Zúñiga; inferido); el deán de Calahorra, autor de una propuesta que el Rey había mandado estudiar; el cardenal de Como; el legado (NO VERIFICADO de quién se trata); y, en la parte en claro, **[Juan (João) Gómez de Silva](https://fuggerzeitungen.univie.ac.at/en/personen/gomes-da-silva-joao)**, embajador de Portugal en Roma, que fue a despedirse antes de ir a besar la mano al Rey; su pariente **[Ruy Gómez de Silva](https://es.wikipedia.org/wiki/Ruy_G%C3%B3mez_de_Silva)**, príncipe de Éboli, ya muerto; y **[don Antonio](https://es.wikipedia.org/wiki/Antonio,_prior_de_Crato)**, prior de Crato, el otro pretendiente a la corona de Portugal.
 
 *Cada nombre lleva a su biografía, casi siempre en Wikipedia, y cada retrato, a su original. Los nombres sin enlace son de personas de las que no hemos encontrado una biografía segura.*
 
@@ -82,7 +84,11 @@ Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), reco
 
 ## Qué dice, en español y en inglés
 
-Resumen del descifrado de la época (h. 37r-37v), que la clave reconstruida lee al 87 %:
+**La parte en claro** (h. 36r, final de 38r y 38v). Alcañices se alegra de la victoria de Lisboa y cuenta que el papa estaba en la Villa y él en cama,
+con gota y calentura: otro tuvo que hacer la gestión. Al final recomienda al embajador de Portugal, Juan Gómez de Silva, que vuelve a dar la
+obediencia al Rey y nunca quiso oír a don Antonio, el otro pretendiente.
+
+**La parte en cifra.** Resumen del descifrado de la época (h. 37r-37v), que la clave reconstruida lee al 87 %:
 
 - **El legado.** Sobre el trato al legado hubo «toda satisfación». Los descontentos de que se había escrito fueron solo por el negocio,
   y de lo demás dicen que está muy contento.
@@ -138,9 +144,23 @@ La tabla completa, con el peso de cada valor, está en [`resultados/edicion_v2.t
 
 ## Cambios recientes y conclusiones
 
+### La carta entera, y un nombre corregido · 29 de diciembre de 2026
+
+![Dos recortes de la letra de la carta: arriba, «Juo Gomez de Silua que es el que aqui residia por Embaxor de Portugal»; abajo, «es de los mas cercanos deudos que Ruy gomez dexo en Portu-»](docs/img/carta_1580_embajador.jpg)
+
+*Los dos nombres, en la h. 38r y en la 38v: la primera letra no es la misma. Foto: Biblioteca Nacional de España, MSS/18181, imágenes 42 y 43 del visor,
+CC BY 4.0; recortada.*
+
+- **Copiadas enteras las partes en claro** (h. 36r, final de 38r y 38v), que faltaban. Con ellas la carta se lee seguida, en español y en inglés:
+  [lectura](lectura_carta_1580.md).
+- **Corregimos el nombre del embajador de Portugal.** No es Ruy Gómez de Silva, sino Juan (João) Gómez de Silva. Ruy Gómez es el pariente que la
+  carta nombra después.
+- **Corregimos otra cosa del informe.** Quien va a dar la obediencia al Rey es ese embajador, no Alcañices.
+- El principio en claro explica una frase de la cifra: Jacobo Boncompagni escribe «desde la villa» porque el papa estaba en la Villa.
+
 ### La clave de la carta de 1580 está reconstruida: tres párrafos bastan para leer el cuarto · 28 de diciembre de 2026
 
-![Renglones de números con marcas, cerrados con una raya y la marca «ǂ»; debajo, en letra corriente, «Ruy Gómez de Silva que aquí residía por embaxador»](docs/img/carta_1580_fin_cifra.jpg)
+![Renglones de números con marcas, cerrados con una raya y la marca «ǂ»; debajo, en letra corriente, «Juo Gomez de Silua que es el que aqui residia por Embaxor»](docs/img/carta_1580_fin_cifra.jpg)
 
 *Final de la cifra de la h. 38r, cerrado con la marca «ǂ»; debajo sigue la carta en claro. Foto: Biblioteca Nacional de España,
 MSS/18181, imagen 42 del visor, CC BY 4.0; recortada.*

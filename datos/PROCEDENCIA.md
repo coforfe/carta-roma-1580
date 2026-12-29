@@ -17,6 +17,10 @@ Los originales de `raw/` se guardan tal como llegaron y no se modifican, renombr
 | Archivo | Imagen | Contenido | Bytes | SHA-256 |
 |:-:|:-:|:--|:-:|:-:|
 | `raw/mss18181_img040.pdf` | 40 | Sobrescrito y comienzo de la carta, en claro (hoja 35) | 403012 | `8f3da31b2856667134185ca852bb393cbe56050c29009e78acaf6d7d8bb07923` |
-| `raw/mss18181_img041.pdf` | 41 | Cifra; desde el sexto renglón, con el claro entre líneas | 463059 | `e5886d1f79da2d86382076d8da79b4e14b938b1765f73b3076333c5753b051a7` |
-| `raw/mss18181_img042.pdf` | 42 | Cifra con el claro entre líneas | 441224 | `34444462b21164a7113b018ad813c5a4bbd56f68e7cbfa6ed4a395493d77f50a` |
-| `raw/mss18181_img043.pdf` | 43 | Cifra con el claro entre líneas, fecha (Roma, oct. 1580) y firma | 368457 | `06801bfa600fa4640130bd649b061ffa2a25788a1947ceb08035e4113998c68e` |
+| `raw/mss18181_img041.pdf` | 41 | Izda.: cifra (36v); dcha.: descifrado de la época (37r) | 463059 | `e5886d1f79da2d86382076d8da79b4e14b938b1765f73b3076333c5753b051a7` |
+| `raw/mss18181_img042.pdf` | 42 | Izda.: descifrado de la época (37v); dcha.: cifra (38r) | 441224 | `34444462b21164a7113b018ad813c5a4bbd56f68e7cbfa6ed4a395493d77f50a` |
+| `raw/mss18181_img043.pdf` | 43 | Izda.: final en claro (38v), fecha (Roma, 3 oct. 1580) y firma; dcha.: 39r, con el sobrescrito por transparencia | 368457 | `06801bfa600fa4640130bd649b061ffa2a25788a1947ceb08035e4113998c68e` |
+
+- **Corrección (2026-12-29, a raíz de una pregunta de Cyphersolver en el issue 4779):** las descripciones de las imágenes 41 a 43
+  decían «con el claro entre líneas». No es así: lo que se ve entre los renglones es tinta que se transparenta de la otra cara; el
+  descifrado de la época está en la hoja suelta 37 (comprobado de nuevo en las fotos). Se han corregido las tres filas.

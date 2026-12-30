@@ -24,3 +24,9 @@ Los originales de `raw/` se guardan tal como llegaron y no se modifican, renombr
 - **Corrección (2026-12-29, a raíz de una pregunta de Cyphersolver en el issue 4779):** las descripciones de las imágenes 41 a 43
   decían «con el claro entre líneas». No es así: lo que se ve entre los renglones es tinta que se transparenta de la otra cara; el
   descifrado de la época está en la hoja suelta 37 (comprobado de nuevo en las fotos). Se han corregido las tres filas.
+
+## Clave Cp.30 (consultada el 2026-12-30)
+
+- **Fuente:** copia de Brice Dudout en Cyphersolver, [`targets/genova1580/key_frozen.tsv`](https://github.com/dbourdeau/cyphersolver/blob/main/targets/genova1580/key_frozen.tsv),
+  CC BY 4.0; según su cabecera, de S. Tomokiyo, *Cryptiana*, y J. P. Devos. Leída en línea; no se guarda copia aquí.
+- **Uso:** los valores de las sílabas están en `analisis/tabla_cp30.py`, con su crédito. Las palabras enteras son de esta carta.

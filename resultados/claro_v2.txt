@@ -1,0 +1,42 @@
+# Descifrado de la época de la carta de Roma de 1580 (BNE MSS/18181, h. 37r-37v; imágenes 41 dcha. y 42 izda.). Transcripción v2, un lector (Claude), 2026-12-30.
+# Repaso de claro_v1.txt en las imágenes, con la clave Cp.30 a la vista. Claro_v1.txt no se corrige.
+# Grafía de la carta. (letras) = abreviatura desarrollada. [tachado] = palabra tapada con tinta. Los «[?]» de la v1 ya se leen.
+G 37r aca no ay sombra de sentimiento acerca del tratamiento
+G 37r del legado sino toda satisfacion y los descontentamien
+G 37r tos q(ue) dixe q(ue) el hauia escrito entiendo q(ue) solo fueron del mismo
+G 37r negocio y comission a q(ue) fue y q(ue) de todo lo demas dizen
+G 37r que muestra estar muy contento
+G 37r al virrey de nap(ole)s escriui acerca de la platica q(ue) el dean
+G 37r de calahorra propuso a v m(ajesta)d para q(ue) me [tachado] auise
+G 37r y aduierta de lo q(ue) se deue hazer en aquel negocio y
+G 37r aunq(ue) me ha respondido q(ue) le parescia q(ue) deuia yo pro
+G 37r curar saber por via del cardenal de como si su s(antida)d ha
+G 37r uia passado aquella platica con el dean me paresce
+G 37r de gran inconuiniente pues seria facil cosa q(ue) el papa
+G 37r no gustasse de q(ue) el car(denal) de como lo entendiesse y que
+G 37r quiça seria obligalle a dezir o q(ue) no se le acordaua de
+G 37r tal platica o a negalla con lo qual se ponia en peli
+G 37r gro de q(ue) se perdiesse este camino q(ue) agora esta abierto
+G 37r para negociar por el q(ue) a mi juyzio le tengo por el mas
+G 37r seguro segun lo q(ue) he podido entender de algunas pala
+G 37r bras q(ue) en razon desto me dizen q(ue) ha dicho el papa y de
+G 37r todo ello y de lo demas q(ue) se me ha offrescido he auisado
+G 37r al virrey de nappoles y quando su resp(ues)ta viniere se
+G 37r attendera a ver lo q(ue) en esto se deue hazer como v m(ajesta)d
+G 37r lo manda
+G 37r y en lo q(ue) toca al ressentimiento por agora no me paresce
+G 37r q(ue) ay q(ue) tratar dello pues la resolucion en lo de las juri
+G 37r dictiones va al passo q(ue) hasta aqui ha andado y presupo
+G 37r ne v m(ajesta)d q(ue) el ressentimiento se ha de hazer hauiendo
+G 37v precedido el componerse lo de las jurisdictiones pri
+G 37v mero
+G 37v jacobo boncompano me escriuio desde la villa q(ue) hauia
+G 37v dicho a su s(antida)d que esta era buena occasion de persuadir
+G 37v a v m(ajesta)d q(ue) hiziesse jornada a ingalat(er)ra y q(ue) p(ar)a ello
+G 37v podia offrescer a v m(ajesta)d el subsidio y q(ue) el papa le hauia
+G 37v respondido q(ue) agora q(ue) v m(ajesta)d era rey de portugal no tenia
+G 37v tanta necessidad de ayuda para la jornada y q(ue) otra
+G 37v vez q(ue) se hauia mouido esta platica su s(antida)d hauia he
+G 37v cho vn gran offrescimiento para esta empresa y q(ue)
+G 37v hablo con mucho gusto en ello aunq(ue) no le salio
+G 37v a nada en lo del subsidio

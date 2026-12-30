@@ -1,0 +1,153 @@
+# Edición v3 (analisis/edicion_1580_v3.py): cifra_v2.txt leída con Cp.30 (analisis/tabla_cp30.py). Es edición, no prueba: la copia v2 se hizo con la clave a la vista.
+
+grupos: 704; sílabas 676, palabras 28, sin valor 0; con duda de lectura: 2
+lugares cambiados de la copia v1 a la v2, sin contar los signos escritos de otra forma (11e por «1te», 16i por «167»…): 48
+
+## Letras del descifrado de la época que salen en su orden (claro_v2.txt; sin h, letras dobles, ni diferencia entre u/v, i/j/y)
+copia v1, sin tocar: 0.884 de 1623 letras  (A 0.917, B 0.907, C 0.861, D 0.837)
+copia v2, repasada en la foto: 0.994 de 1623 letras  (A 1.000, B 0.996, C 0.987, D 0.991)
+
+## Lo que aún difiere entre la cifra v2 y el descifrado (contexto · cifra → descifrado · contexto)
+B: esescr·e → i·uiacer
+B: relmas·∅ → s·eguros
+B: eaofre·∅ → s·cidoea
+C: asiuri·s → ∅·decion
+C: iurisd·e → i·ciones
+C: risdec·∅ → t·ionesu
+C: risdic·∅ → t·ionesp
+D: iaofre·∅ → s·ceraum
+D: oestap·r → l·aticas
+D: anofre·∅ → s·cimien
+D: toenel·a → o·aunque
+
+## La tabla de la v2 (sacada de esta carta) frente a Cp.30, grupo a grupo, sobre la copia v1
+mismo valor: 640 de 700; sin valor en la v2: 30; sin valor en Cp.30: 7; distinto: 23. De los que no tenían valor en la v2, 19 son palabras enteras (sin contar los grupos ilegibles de la copia v1)
+  6  14s*: v2 «∅», Cp.30 «v majestad»
+  3  107*: v2 «∅», Cp.30 «su santidad»
+  3  10y: v2 «a», Cp.30 «∅»
+  3  1H: v2 «gal», Cp.30 «ga»
+  3  21: v2 «∅», Cp.30 «que»
+  3  35+_: v2 «pra», Cp.30 «pla»
+  3  42: v2 «∅», Cp.30 «agora»
+  2  14ev: v2 «or», Cp.30 «jor»
+  2  3b: v2 «cri», Cp.30 «ei»
+  2  4: v2 «∅», Cp.30 «e»
+  2  67: v2 «∅», Cp.30 «aunque»
+  2  6: v2 «∅», Cp.30 «d»
+  2  89: v2 «card», Cp.30 «cardenal»
+  1  14+: v2 «a», Cp.30 «ja»
+  1  17=: v2 «∅», Cp.30 «ns»
+  1  18^: v2 «∅», Cp.30 «on»
+  1  24: v2 «∅», Cp.30 «t»
+  1  28.: v2 «se», Cp.30 «ye»
+  1  28e: v2 «so», Cp.30 «yo»
+  1  30+: v2 «bla», Cp.30 «bra»
+  1  30+=: v2 «blas», Cp.30 «bras»
+  1  31:: v2 «cri», Cp.30 «cr»
+  1  38: v2 «∅», Cp.30 «aca»
+  1  38b: v2 «pri», Cp.30 «∅»
+  1  6:: v2 «∅», Cp.30 «dd»
+  1  7+.: v2 «ca», Cp.30 «∅»
+  1  72*: v2 «portugal», Cp.30 «rey de portugal»
+  1  79+: v2 «ra», Cp.30 «buena»
+  1  7: v2 «iu», Cp.30 «c»
+  1  8^: v2 «el», Cp.30 «bn»
+  1  an: v2 «que», Cp.30 «∅»
+  1  bana: v2 «ingalaterra», Cp.30 «∅»
+  1  num: v2 «∅», Cp.30 «occasion»
+  1  pe: v2 «p», Cp.30 «po»
+  1  ral: v2 «∅», Cp.30 «inconuiniente»
+  1  sem: v2 «∅», Cp.30 «negocio»
+  1  ss.: v2 «∅», Cp.30 «aqui»
+
+## Palabras con número, en orden de número (alfabeto de la época: u = v, ç = c; Farnesio, tabla v3 de coforfe/carta-farnesio-1580)
+sin cruz, solo esta carta: 15 de 15 parejas en orden; 6 palabras, 1 orden posible de 720
+sin cruz, con las de Farnesio (EST,LEG,1416,225): 45 de 45 parejas en orden; 10 palabras, 1 orden posible de 3628800
+   38 aca, 42 agora, 52 antes, 55 aqui, 66 aun, 67 aunque, 79 buena, 82 campana, 89 cardenal, 98 cauallo
+con cruz, solo esta carta: 15 de 15 parejas en orden; 6 palabras, 1 orden posible de 720
+con cruz, con las de Farnesio (EST,LEG,1416,225): 253 de 253 parejas en orden; 23 palabras, 1 orden posible de 25852016738884976640000
+   6 pero, 7 persona, 11 placa, 12 platica, 21 porque, 38 prudencia, 41 qual, 44 quando, 58 remedio, 62 resolucion, 70 rey, 72 rey de portugal, 76 satisfacion, 87 senor, 89 seruicio, 95 soldado, 107 su santidad, 113 tambien, 117 termino, 118 tiempo, 133 uerdad, 137 uirrei, 145 uuestra magestad
+
+## Renglón a renglón (· separa grupos; {palabra} = grupo que vale una palabra)
+36v.01  {aca}·no·a·y·som·bra·de·sen·ti·mi·en·to·a·cer·ca·del
+36v.02  tra·ta·mi·en·to·del·le·ga·do·si·no·to·da·{satisfacion}
+36v.03  y·los·des·con·ten·ta·mi·en·tos·que·di·xe·que·el·a
+36v.04  ui·a·es·cri·to·en·ti·en·do·que·so·lo·fu·e·ron·del
+36v.05  mis·mo·ne·go·ci·o·y·co·mi·si·on·a·que·fu·e·y·que
+36v.06  de·to·do·lo·de·mas·di·zen·que·mu·es·tra·es·tar
+36v.07  mu·y·con·ten·to
+36v.08  al·{virrey}·de·na·po·les·es·cre·ui·a·cer·ca·de·la·pla·ti·ca
+36v.09  que·el·de·an·de·ca·la·ho·rra·pro·pu·so·a·{v majestad}·pa
+36v.10  ra·que·me·a·ui·se·y·a·d·ui·er·ta·de·lo·que·se
+36v.11  de·ue·ha·zer·en·a·quel·{negocio}·y·{aunque}·me·ha·res·pon·di·do
+36v.12  que·le·pa·res·ci·a·que·de·ui·a·yo·pro·cu·rar·sa
+36v.13  ber·por·ui·a·del·{cardenal}·de·co·mo·si·{su santidad}·ha·ui·a·pa·ssa
+36v.14  do·a·que·lla·pla·ti·ca·con·el·de·an·me·pa·res·ce
+36v.15  de·gran·{inconuiniente}·pu·es·se·ri·a·fa·cil·co·sa·que·el·pa
+36v.16  pa·no·gus·ta·se·de·que·el·{cardenal}·de·co·mo·lo·en·ten·di
+36v.17  e·sse·y·que·qui·ca·se·ri·a·o·bli·ga·lle·a·de·zir·o
+36v.18  que·no·se·le·a·ccor·da·ua·de·tal·pla·ti·ca·o·a·ne
+36v.19  ga·lla·con·lo·qual·se·po·ni·a·en·pe·li·gro·de·que
+36v.20  se·per·di·e·sse·es·te·ca·mi·no·que·{agora}·es·ta·a·bi
+36v.21  er·to·pa·ra·ne·go·ci·ar·por·el·que·a·mi·ju·y·zi
+36v.22  o·le·ten·go·por·el·mas·se·gu·ro·se·gun·lo·que·he
+36v.23  po·di·do·en·ten·der·de·al·gu·nas·pa·la·bras·que·en
+36v.24  ra·zon·des·to·me·di·zen·que·ha·di·co·el·pa·pa·y·de
+36v.25  to·do·e·llo·y·de·lo·de·mas·que·se·me·ha·o·ffre·ci·do
+38r.01  he·a·ui·sa·do·al·{virrey}·de·na·po·les·y·quan·do·su·res
+38r.02  pu·es·ta·ui·ni·e·re·se·a·ten·de·ra·a·uer·lo·que
+38r.03  en·es·to·se·de·ue·ha·zer·co·mo·{v majestad}·lo·man·da
+38r.04  y·en·lo·que·to·ca·al·re·sen·ti·mi·en·to·por·{agora}
+38r.05  no·me·pa·res·ce·que·a·y·que·tra·tar·de·llo·pu·es·la
+38r.06  {resolucion}·en·lo·de·las·ju·ris·de·cci·o·nes·ua·al·pa·sso·que
+38r.07  has·ta·{aqui}·ha·an·da·do·y·pre·su·po·ne·{v majestad}·que·el
+38r.08  re·sen·ti·mi·en·to·se·ha·de·ha·zer·ha·ui·en·do
+38r.09  pre·ce·di·do·el·com·po·ner·se·lo·de·las·ju·ris·di·cci·o
+38r.10  nes·pri·me·ro
+38r.11  ja·co·bo·bon·com·pa·ño·me·es·cri·ui·o·des·de·la·ui
+38r.12  lla·que·ha·ui·a·di·co·a·{su santidad}·que·es·ta·e·ra·{buena}
+38r.13  {occasion}·de·per·su·a·dir·a·{v majestad}·que·hi·zi·e·sse·jor·na
+38r.14  da·a·{ingalaterra}·y·que·pa·ra·e·llo·po·di·a·o·ffre·cer·a
+38r.15  {v majestad}·el·su·b·si·di·o·y·que·el·pa·pa·le·ha·ui·a
+38r.16  res·pon·di·do·que·{agora}·que·{v majestad}·e·ra·{rey de portugal}·no·te·ni·a
+38r.17  tan·ta·ne·ce·si·da·d·de·a·yu·da·pa·ra·la·jor
+38r.18  na·da·y·que·o·tra·ue·z·que·se·ha·ui·a·mo·ui
+38r.19  do·es·ta·pra·ti·ca·{su santidad}·ha·ui·a·he·co·un·gran
+38r.20  o·ffre·ci·mi·en·to·pa·ra·es·ta·em·pre·sa·y·que
+38r.21  ha·blo·con·mu·co·gus·to·en·e·lla·{aunque}·no·le·sa
+38r.22  li·o·a·na·da·en·lo·del·su·b·si·di·o
+
+## Cambios de la copia v1 a la v2, por renglón
+36v.01  10y 23e → 10 y 23e`
+36v.04  3b → 31b; 17e 21 → 15e 2i
+36v.05  21 → 2i
+36v.06  6: → 6.; 17= → 16i
+36v.07  9 → y
+36v.08  31: → 31.; 7+. → 7+
+36v.09  20+ → 20i
+36v.10  28. → 28
+36v.11  9 → y
+36v.13  12+= → 12+; 22+: → 23+:
+36v.14  15+ → 15+:; 3 → 3'
+36v.15  20+ 4 → 20i 4=; 24 ? → 2+ 7b'
+36v.16  29.^ → 24.^
+36v.17  23b → 21b; 15. → 15.:
+36v.18  7ev → 7e:v
+36v.19  21+ → 21+'
+36v.23  12+= → 17+=; 15+= → 15+
+36v.24  8^ → 3'; 9 → y
+36v.25  15e → 15e:
+38r.01  ? ? → ∅
+38r.02  ? 20+ → 20i; ^ → 24.^
+38r.05  10y → 10 y; 20+ → 20i
+38r.07  3 → 3'
+38r.09  7e' → 7e`
+38r.10  38b → 35b
+38r.11  7e' → 7e`; 3b → 31b
+38r.12  15+ an → 15+: 21.
+38r.13  9 → 3
+38r.14  bana → bam; 8 15e → 3 15e:
+38r.17  10y 7 → 10 yi; 22+: → 22+
+38r.19  3 → 3=
+38r.20  3' → 3`
+38r.21  17+ → 12+; 15+ → 15+:

@@ -7,7 +7,8 @@ Biblioteca Nacional de España, MSS/18181, h. 36-39, CC BY 4.0. Volver a la [por
 **Cómo leer esta página.** La carta tiene tres partes: empieza en claro (h. 36r), sigue en cifra (h. 36v y 38r) y acaba en claro (final de 38r y 38v). Se ha regularizado la ortografía y la puntuación. Entre [corchetes], lo ilegible o dudoso.
 
 - Las partes en claro son copia nuestra de las fotos. Renglón a renglón, con su grafía: [`resultados/claro_36r_38v_v1.txt`](resultados/claro_36r_38v_v1.txt).
-- La parte en cifra se da aquí según **el descifrado que hizo la secretaría del Rey en 1580** (h. 37): [`resultados/claro_v1.txt`](resultados/claro_v1.txt). Nuestra clave lee lo mismo al 87 %: [`resultados/edicion_v2.txt`](resultados/edicion_v2.txt).
+- La parte en cifra se da aquí según **el descifrado que hizo la secretaría del Rey en 1580** (h. 37): [`resultados/claro_v2.txt`](resultados/claro_v2.txt). La cifra, leída con la clave publicada Cp.30, dice lo mismo: [`resultados/edicion_v3.txt`](resultados/edicion_v3.txt).
+- **Corregida el 30 de diciembre de 2026:** la primera frase de la cifra estaba mal leída, y ya no quedan huecos en esa parte.
 
 ## 1. En claro (h. 36r)
 
@@ -19,13 +20,13 @@ Biblioteca Nacional de España, MSS/18181, h. 36-39, CC BY 4.0. Volver a la [por
 
 ## 2. En cifra (h. 36v y 38r)
 
-> Acerca […] del sentimiento, acerca del tratamiento del legado [ilustrísimo?], toda satisfación; y los descontentamientos que dije que él había escrito, entienda que sólo fueron del mismo negocio[s] y […], y que de todo lo demás dicen que a mí me [afirma?] estar muy contento.
+> Acá no hay sombra de sentimiento acerca del tratamiento del legado, sino toda satisfación; y los descontentamientos que dije que él había escrito, entiendo que sólo fueron del mismo negocio y comisión a que fue, y que de todo lo demás dicen que muestra estar muy contento.
 >
-> Al virrey de Nápoles escribí acerca de la plática que el deán de Calahorra propuso a Vuestra Majestad, para que me […] avisase de lo que se debe hacer en aquel negocio y […] y advierta de lo que […]. Aunque me ha respondido que le parescía que debía yo procurar saber, por vía del cardenal de Como, si Su Santidad había pasado aquella plática con el deán, me paresce de gran inconviniente; pues sería fácil cosa que el Papa no gustase de que el cardenal de Como lo entendiese, y que quizá sería obligalle a decir o que no se le acordaba de tal plática, o a negalla; con lo cual se ponía en peligro de que se perdiese este camino que agora está abierto para negociar por él, que a mi juicio le tengo por el más seguro, según lo que he podido entender de algunas palabras que en razón desto me dicen que ha dicho el Papa. Y de todo ello, y de lo demás que se me ha ofrescido, he avisado al virrey de Nápoles; y cuando su respuesta tuviere, se atenderá a ver lo que en esto se debe hacer, como Vuestra Majestad lo manda.
+> Al virrey de Nápoles escribí acerca de la plática que el deán de Calahorra propuso a Vuestra Majestad, para que me avise y advierta de lo que se debe hacer en aquel negocio; y aunque me ha respondido que le parescía que debía yo procurar saber, por vía del cardenal de Como, si Su Santidad había pasado aquella plática con el deán, me paresce de gran inconviniente; pues sería fácil cosa que el Papa no gustase de que el cardenal de Como lo entendiese, y que quizá sería obligalle a decir o que no se le acordaba de tal plática, o a negalla; con lo cual se ponía en peligro de que se perdiese este camino que agora está abierto para negociar por él, que a mi juicio le tengo por el más seguro, según lo que he podido entender de algunas palabras que en razón desto me dicen que ha dicho el Papa. Y de todo ello, y de lo demás que se me ha ofrescido, he avisado al virrey de Nápoles; y cuando su respuesta viniere, se atenderá a ver lo que en esto se debe hacer, como Vuestra Majestad lo manda.
 >
 > Y en lo que toca al resentimiento, por agora no me paresce que hay que tratar dello, pues la resolución en lo de las jurisdiciones va al paso que hasta aquí ha andado, y presupone Vuestra Majestad que el resentimiento se ha de hacer habiendo precedido el componerse lo de las jurisdiciones primero.
 >
-> Jacobo Boncompaño me escribió desde la Villa que había dicho a Su Santidad que ésta era buena ocasión de persuadir a Vuestra Majestad que hiciese jornada a Ingalaterra, y que para ello podía ofrecer a Vuestra Majestad el subsidio; y que el Papa le había respondido que, agora que Vuestra Majestad era rey de Portugal, no ternía tanta necesidad de ayuda para la jornada; y que otra vez que se había movido esta plática, Su Santidad había hecho un gran ofrecimiento para esta empresa, y que habló con mucho gusto en ello, aunque no le salió a nada en lo del subsidio.
+> Jacobo Boncompaño me escribió desde la Villa que había dicho a Su Santidad que ésta era buena ocasión de persuadir a Vuestra Majestad que hiciese jornada a Ingalaterra, y que para ello podía ofrecer a Vuestra Majestad el subsidio; y que el Papa le había respondido que, agora que Vuestra Majestad era rey de Portugal, no tenía tanta necesidad de ayuda para la jornada; y que otra vez que se había movido esta plática, Su Santidad había hecho un gran ofrecimiento para esta empresa, y que habló con mucho gusto en ello (en la cifra, «en ella»), aunque no le salió a nada en lo del subsidio.
 
 ## 3. En claro (final de la h. 38r y h. 38v)
 
@@ -41,6 +42,7 @@ Biblioteca Nacional de España, MSS/18181, h. 36-39, CC BY 4.0. Volver a la [por
 
 ## Notas
 
+- **«Sentimiento»** es aquí resentimiento, disgusto (inferido por el contexto). «Él», el que había escrito sus descontentos, parece el legado (inferido).
 - **La victoria de Lisboa.** El 25 de agosto de 1580 el ejército del duque de Alba venció en Alcántara, a las puertas de Lisboa, a don Antonio, prior de Crato, que también pretendía la corona. La carta del Rey que aquí se contesta es de cinco días después.
 - **Don Antonio y el infante don Luis.** Don Antonio era hijo del infante don Luis. Por eso tiene mérito que el embajador, criado en casa del padre, no apoyara al hijo.
 - **Juan Gómez de Silva** es João Gomes da Silva, enviado de Portugal ante el papa de 1573 a 1581 según la base de datos [Fuggerzeitungen](https://fuggerzeitungen.univie.ac.at/en/personen/gomes-da-silva-joao). Hasta hoy lo llamábamos «Ruy Gómez de Silva»: era un error nuestro.

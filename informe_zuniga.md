@@ -113,6 +113,30 @@ claro de la época, con controles (tablas barajadas, *Quijote* cifrado), siguien
 - Cotejo letra a letra: las diferencias son sobre todo palabras que la cifra escribe con un grupo propio que sale una sola vez
   (umd, susd, agora, aunque) y confusiones r/l y l/m en marcas de encima pequeñas (inferido: lectura dudosa de la marca).
 
+## Corrección: la clave es Cp.30, y la copia repasada (2026-12-30)
+
+- **De quién es la clave (comprobado).** La tabla que sacamos en la prueba 2 es una parte de **Cp.30**, cifra general de Felipe II publicada por
+  J. P. Devos y S. Tomokiyo (*Cryptiana*). La vimos en la copia de Brice Dudout (Cyphersolver, `targets/genova1580/key_frozen.tsv`), al leer la carta
+  de Farnesio de 1580 (`coforfe/carta-farnesio-1580`). No hemos consultado el libro ni la página. Lo dicho antes en este informe («lo nuevo es la clave
+  reconstruida») queda corregido por este apartado; las pruebas 1 y 2 y sus archivos no se tocan.
+- **Comparación grupo a grupo, sobre la copia v1:** 640 de 700 grupos legibles tienen el mismo valor en las dos tablas. De los otros, 30 no tenían valor
+  en la nuestra (19 palabras enteras y 11 sílabas), 23 tenían otro y 7 no se forman con las piezas de Cp.30 tal como los copiamos.
+- **Copia repasada** (`resultados/cifra_v2.txt`, `resultados/claro_v2.txt`): todos los renglones, mirados otra vez en las imágenes 41 y 42, con la clave y
+  el descifrado a la vista. Cambian 48 lugares de la cifra; la lista, en `resultados/edicion_v3.txt`. **Es edición, no prueba.**
+- **El error más visible era del descifrado, no de la clave:** el primer renglón de la h. 37r dice «Aca no ay sombra de sentimiento», y lo habíamos copiado
+  como «[acerca tachado] acerca [?] del sentimiento». También: «negocio y comission a q fue», «que muestra estar», «y aduierta de lo q se deue
+  hazer», «viniere» y «no tenia».
+- **Resultado:** los 704 grupos tienen valor. Con la copia v1 sin tocar, Cp.30 y las palabras dan 0,884 de las letras del descifrado; con la v2, 0,994.
+  Lo que difiere es ortografía («offrescido», «jurisdictiones»), «escreui» por «escriui» (dudoso en la foto), «pratica» por «platica» (falta la raya
+  de debajo) y «en ella» por «en ello».
+- **Palabras nuevas** (de esta carta, por el descifrado): 38 acá, 42 agora, 55 aquí, 67 aunque, 79 buena, 107* Su Santidad, 145* Vuestra Majestad
+  (copiado antes «14s*»: el 5 de esta mano parece una s), sem negocio, ral inconviniente, num ocasión. 72* es «rey de Portugal», no solo «Portugal».
+  «bam» o «bana» (Ingalaterra): dudoso.
+- **Orden alfabético (comprobado):** los seis números sin cruz van en orden (15 de 15 parejas) y los seis con cruz, también (15 de 15); al azar, una vez de
+  cada 720 cada lista. Sus valores salen del descifrado, sin mirar el orden. Juntas con las palabras de Farnesio siguen en orden, pero allí
+  dos (plaza y pero) se corrigieron por el orden mismo: esa cuenta no se usa como prueba.
+- **Límite:** un solo lector. Las palabras de un solo sitio (diez de dieciséis) dependen de ese sitio.
+
 ## Publicación (2026-12-28)
 
 - Repositorio público: https://github.com/coforfe/carta-roma-1580 (con la autorización permanente para lecturas que han pasado su prueba).

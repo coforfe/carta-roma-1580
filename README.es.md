@@ -5,10 +5,10 @@
 **Parte de la serie [Cartas en clave, 1523-1690](https://github.com/coforfe/cartas-cifradas/blob/main/README.es.md#carta-1580).**
 
 > **Estado:**
-> - **Clave reconstruida y probada**, con la predicción sellada antes de mirar: el sistema por piezas que sacamos de tres párrafos lee
->   el cuarto, apartado, con el 59,5 % de sus letras (tablas barajadas, 16,5 % como mucho).
-> - **La carta ya tiene su descifrado de la época**, en hoja aparte. Lo nuevo es la clave y el sistema, no el contenido.
-> - No hemos encontrado ninguna lectura anterior de esta clave. Aviso en Cyphersolver: [aviso 4779](https://github.com/dbourdeau/cyphersolver/issues/4779); ficha [`targets/alcanices1580`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580).
+> - **La cifra se lee entera** y dice lo mismo que el descifrado que hizo la secretaría del Rey en 1580: coincide el 99,4 % de las letras.
+> - **La clave no es nuestra.** Es la **Cp.30** de Felipe II, publicada por J. P. Devos y S. Tomokiyo. Hasta el 30 de diciembre de 2026 decíamos aquí
+>   que la habíamos reconstruido nosotros, sin saber que estaba publicada.
+> - Aviso en Cyphersolver: [aviso 4779](https://github.com/dbourdeau/cyphersolver/issues/4779); ficha [`targets/alcanices1580`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/alcanices1580).
 >   **Falta** que lo revise una persona experta.
 
 **La carta entera, comentada:** [español](lectura_carta_1580.md) · [English](lectura_carta_1580.en.md)
@@ -19,7 +19,7 @@
 
 ## Resumen ejecutivo
 
-*Última actualización: 29 de diciembre de 2026.*
+*Última actualización: 30 de diciembre de 2026.*
 
 En el otoño de 1580 don **Álvaro de Borja, marqués de Alcañices**, escribió desde Roma a Felipe II una carta con dos páginas en cifra.
 Se conserva en la Biblioteca Nacional de España, en el tomo de *Cartas dirigidas a Felipe II por diferentes personas* (MSS/18181,
@@ -28,7 +28,7 @@ en claro que sacó la secretaría del Rey.
 
 Este es un estudio histórico y lingüístico. «Cifra», «clave» y «descifrar» se refieren solo a este texto del siglo XVI.
 
-![A la izquierda, renglones de números con marcas, como «38 17e 10y 23e 30+ 6.»; a la derecha, en letra corriente, «Acerca del sentimiento acerca del tratamiento del legado…»](docs/img/carta_1580_cifra_y_descifrado.jpg)
+![A la izquierda, renglones de números con marcas, como «38 17e 10y 23e 30+ 6.»; a la derecha, en letra corriente, «Acá no ay sombra de sentimiento acerca del tratamiento del legado…»](docs/img/carta_1580_cifra_y_descifrado.jpg)
 
 *A la izquierda, el principio de la cifra (h. 36v); a la derecha, el principio del descifrado de la época (h. 37r). Foto: Biblioteca
 Nacional de España, MSS/18181, imagen 41 del visor, CC BY 4.0; recortada.*
@@ -42,13 +42,14 @@ Nacional de España, MSS/18181, imagen 41 del visor, CC BY 4.0; recortada.*
   sus 1524 letras dan 2,1 letras por grupo de cifra.
 - **Cada grupo se compone de tres piezas** (comprobado en las pruebas): un **número** para la consonante con que empieza la sílaba, una
   **marca detrás** para la vocal y, a veces, una **marca encima** para la consonante final. Así, «sentimiento» = 23.^ 24b 16b 3^ 24e.
+- **La clave es la Cp.30 de Felipe II** (comprobado): lee los 704 grupos de la carta y da el mismo texto que el descifrado de la época.
 - **No es la clave de Roma de 1573** (prueba 1), aunque el sistema se le parece: la de 1573 también da la consonante con el número y la
   vocal con una marca, pero con otros valores.
 
 ### Lo que no sabemos
 
-- **Los valores raros.** Los números que salen pocas veces (3, 8, 27, 30, 33-38) y las palabras enteras vistas una sola vez son
-  inseguros.
+- **Las palabras de un solo sitio.** Diez de los dieciséis grupos que valen una palabra entera salen una sola vez; su valor lo da el descifrado de la
+  época. El signo de «Ingalaterra» se lee mal en la foto: «bam» o «bana».
 - **Cuánto falla la transcripción.** La hizo un solo lector, un modelo de Claude.
 
 <!-- contexto -->
@@ -88,10 +89,10 @@ Los retratos vienen de [Wikimedia Commons](https://commons.wikimedia.org/), reco
 con gota y calentura: otro tuvo que hacer la gestión. Al final recomienda al embajador de Portugal, Juan Gómez de Silva, que vuelve a dar la
 obediencia al Rey y nunca quiso oír a don Antonio, el otro pretendiente.
 
-**La parte en cifra.** Resumen del descifrado de la época (h. 37r-37v), que la clave reconstruida lee al 87 %:
+**La parte en cifra.** Resumen del descifrado de la época (h. 37r-37v), que la clave Cp.30 lee igual:
 
-- **El legado.** Sobre el trato al legado hubo «toda satisfación». Los descontentos de que se había escrito fueron solo por el negocio,
-  y de lo demás dicen que está muy contento.
+- **El legado.** «Acá no hay sombra de sentimiento» por el trato que se le dio, «sino toda satisfación». Las quejas que había escrito eran solo por
+  «el mismo negocio y comisión a que fue»; en lo demás, dicen, «muestra estar muy contento».
 - **La propuesta del deán de Calahorra.** Alcañices consultó al virrey de Nápoles. El virrey le aconsejaba preguntar al cardenal de
   Como si el papa había hablado de ello con el deán; Alcañices no lo ve bien. El papa podría molestarse, el cardenal tendría que negarlo
   o decir que no se acordaba, y se perdería «este camino que agora está abierto», el más seguro para negociar.
@@ -102,7 +103,7 @@ obediencia al Rey y nunca quiso oír a don Antonio, el otro pretendiente.
   necesidad de ayuda. Otra vez, cuando se habló de ello, el papa había hecho «un gran ofrecimiento para esta empresa» y había hablado
   con mucho gusto, «aunque no le salió a nada en lo del subsidio».
 
-**In English.** There was «full satisfaction» about the treatment of the legate. Alcañices consulted the Viceroy of Naples about a
+**In English.** In Rome there was «no shadow of resentment» over the treatment of the legate, «but full satisfaction». Alcañices consulted the Viceroy of Naples about a
 proposal of the Dean of Calahorra, but thinks that asking the Cardinal of Como would endanger «this road that is now open». Resentment over
 the jurisdictions should wait until they are settled. Giacomo Boncompagni had told the Pope it was a good moment to urge the King to an
 expedition against England and offer him the subsidy. The Pope answered that, now that Philip was King of Portugal, he would not need
@@ -111,38 +112,73 @@ so much help; on an earlier occasion he had made «a great offer for this enterp
 <!-- clave -->
 ## La clave y el sistema de cifrado
 
-**Origen.** La sacamos nosotros de esta misma carta, casando la cifra con su descifrado de la época con un alineado automático. Primero
-se buscó con tres párrafos y se comprobó en el cuarto, apartado (prueba 2); la tabla final usa los cuatro.
+**De quién es.** Es la **Cp.30**, una cifra general de Felipe II que publicó **J. P. Devos** y que **S. Tomokiyo** explica en su página *Cryptiana*.
+Hemos usado la copia que **Brice Dudout** puso en Cyphersolver ([`targets/genova1580`](https://github.com/dbourdeau/cyphersolver/tree/main/targets/genova1580));
+no hemos visto ni el libro ni la página. **No es nuestra**, aunque aquí lo dijimos hasta el 30 de diciembre de 2026.
 
-**El sistema.** Cada grupo es una sílaba hecha de tres piezas:
+**Cómo llegamos a ella.** Primero sacamos una tabla de esta misma carta, casando la cifra con su descifrado de la época (prueba 2). Esa tabla leyó
+después una [carta de Alejandro Farnesio](https://github.com/coforfe/carta-farnesio-1580) del mismo año, y al estudiarla encontramos la Cp.30. Las
+dos tablas dan el mismo valor a 640 de los 700 grupos legibles de nuestra primera copia. A 30 no les habíamos dado valor; en casi todos los demás,
+el signo estaba mal copiado o el valor nos había salido incompleto.
+
+**El sistema.** Cada grupo es una sílaba hecha de hasta tres piezas:
 
 | Pieza | Dónde va | Valores |
 |:---:|:---:|:---|
-| número | base del grupo | consonante con que empieza la sílaba |
-| marca de detrás | pegada al número | vocal: cola en forma de e = **o**, cruz = **a**, punto = **e**, lazo (b) = **i** |
-| marca de encima | sobre el número | consonante final: ángulo = **n**, uve = **r**, raya = **s**, rasgo inclinado = **l** |
+| número o letra | base del grupo | la consonante con que empieza la sílaba |
+| marca de detrás | pegada a la base | cruz = **a** · punto = **e** · lazo (b) = **i** · cola (e) = **o** · palito = **u** |
+| marca de encima | sobre la base | ángulo = **n** · uve = **r** · raya = **s** · rasgo inclinado = **l** · al revés = **m** · dos puntos = letra doble |
+| raya debajo | bajo la base | la r pasa a **l**: 35+ = pra, con raya = pla |
 
-**Los números** (entre paréntesis, las veces que se ha visto cada valor en el alineado final):
+**Los números** que salen en esta carta:
 
-| Número | Vale | Número | Vale | Número | Vale |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| 6 | d (79) | 17 | n (20) | 24 | t (44) |
-| 7 | c (35) | 20 | p (31) | 25 | v (20) |
-| 8 | b (4) | 21 | qu (36) | 29 | z (8) |
-| 15 | l (33) | 22 | r (26) | 35 | pr / pl (9) |
-| 16 | m (26) | 23 | s (33) | 36 | tr (3) |
+| Número | Vale | Número | Vale | Número | Vale | Número | Vale |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 2 | f | 9, 10 | a | 18 | o | 28 | y |
+| 3, 4 | e | 11 | g | 20 | p | 29 | z |
+| 6 | d | 12 | h | 21 | qu | 30 | br |
+| 7 | c | 14 | j | 22 | r | 31 | cr |
+| 8 | b | 15 | l | 23 | s | 33 | fr |
+| | | 16 | m | 24 | t | 34 | gr |
+| | | 17 | n | 25, 27 | u, x | 35, 36 | pr, tr |
 
-- **Números solos, sin marca, para vocales:** 3 y 4 = e; 9 y 10 = a; 28 = i; 18 = o. Con marca encima hacen sílabas: 3^ = en,
-  3= = es, 9^ = an, 10' = al.
-- **Palabras enteras**, a menudo con una cruz encima o en letras: 72\* = Portugal, «bana» = Ingalaterra, 137\* = virrey,
-  76\* = satisfación, 62\* = resolución, 89 = cardenal. Cada una sale una o dos veces: son inseguras.
+**Palabras enteras.** Las sacamos de esta carta, por el descifrado de la época; 145 con cruz ya estaba en la copia de Dudout. Entre paréntesis,
+cuántas veces sale:
 
-Ejemplo: «tratamiento» = 36+ 24+ 16b 4^ 24e = tra · ta · mi · en · to.
+| Tipo | Palabras |
+|:---:|:---|
+| número con cruz encima | 62 resolución (1) · 72 rey de Portugal (1) · 76 satisfación (1) · 107 Su Santidad (3) · 137 virrey (2) · 145 Vuestra Majestad (6) |
+| número sin cruz | 38 acá (1) · 42 agora (3) · 55 aquí (1) · 67 aunque (2) · 79 buena (1) · 89 cardenal (2) |
+| en letras | sem negocio (1) · ral inconviniente (1) · num ocasión (1) · bam (?) Ingalaterra (1) |
 
-La tabla completa, con el peso de cada valor, está en [`resultados/edicion_v2.txt`](resultados/edicion_v2.txt).
+**Una comprobación que no depende del texto:** en cada una de las dos listas de números, las palabras van por orden alfabético, sin ninguna
+excepción. Al azar, cada lista saldría así una de cada 720 veces.
+
+Ejemplo: 38 · 17e · 10 · y · 23e\` · 30+ · 6. · 23.^ · 24b · 16b · 3^ · 24e = acá · no · a · y · som · bra · de · sen · ti · mi · en · to.
+
+Toda la carta, renglón a renglón, en [`resultados/edicion_v3.txt`](resultados/edicion_v3.txt); la tabla, en
+[`analisis/tabla_cp30.py`](analisis/tabla_cp30.py).
 <!-- /clave -->
 
 ## Cambios recientes y conclusiones
+
+### La clave ya estaba publicada, y la primera frase decía otra cosa · 30 de diciembre de 2026
+
+![Arriba, el primer renglón de la cifra: «38 17e 10 y 23e 30+ 6. 23. 24b 16b 3 24e»; abajo, en letra corriente, «Aca no ay sombra de sentimiento acerca del tratamiento del legado sino toda satisfacion»](docs/img/carta_1580_aca_no_ay_sombra.jpg)
+
+*El primer renglón de la cifra (h. 36v) y, debajo, el del descifrado de la época (h. 37r). Foto: Biblioteca Nacional de España, MSS/18181, imagen 41 del
+visor, CC BY 4.0; recortada.*
+
+- **Corregimos de quién es la clave.** Es la Cp.30 de Felipe II, ya publicada; la tabla que sacamos de esta carta era una parte de ella. La encontramos
+  al leer la [carta de Farnesio](https://github.com/coforfe/carta-farnesio-1580).
+- **Los grupos que dimos por vacíos tienen valor.** Eran treinta: diecinueve son palabras enteras («Vuestra Majestad», «Su Santidad»,
+  «agora», «aunque», «negocio», «acá»…) y once, sílabas, casi todas mal copiadas.
+- **Corregimos el principio de la carta.** Leíamos «Acerca […] del sentimiento». Dice «**Acá no hay sombra de sentimiento** acerca del tratamiento del
+  legado, sino toda satisfación». El error estaba en nuestra copia del descifrado, que ahí se lee mal; la cifra lo aclara.
+- **Ya no quedan huecos en la parte en cifra.** También cambian otras palabras del descifrado, como «no tenía» (leíamos «no ternía») y «cuando su
+  respuesta viniere» (leíamos «tuviere»).
+- **Medida:** la copia antigua de la cifra, sin tocar, da el 88,4 % de las letras del descifrado; la repasada, el 99,4 %. El repaso se hizo con la
+  clave y el descifrado delante: es edición, no una prueba.
 
 ### La carta entera, y un nombre corregido · 29 de diciembre de 2026
 
@@ -177,20 +213,23 @@ MSS/18181, imagen 42 del visor, CC BY 4.0; recortada.*
 | 1 | ¿Lee la carta la clave sellada de Roma de 1573? | No | 7,4 % del descifrado; barajadas p99 8,5 % | > p99 y ≥ 48,5 % |
 | 2 | ¿Lee la tabla por piezas, sacada de tres párrafos, el cuarto? | Superada | 59,5 %; barajadas p99 16,5 % | > p99 y ≥ 56,2 % |
 | — | Edición: tabla de los cuatro párrafos (sin sellar) | Casa | 86,8 % del descifrado | — |
+| — | Edición con la clave publicada Cp.30 y la copia repasada (sin sellar) | Casa | 99,4 % del descifrado | — |
 
 Detalle, predicciones selladas y límites en [`informe_zuniga.md`](informe_zuniga.md). Huellas de las predicciones, en
 [`resultados/PREDICCIONES_SELLADAS.tsv`](resultados/PREDICCIONES_SELLADAS.tsv).
 
 ## Límites
 
-- **Un solo lector.** Toda la transcripción la hizo un modelo de Claude. La cifra se copió y se guardó en git antes de leer el claro.
-- **La medida es parcial.** Cuenta las letras del descifrado que salen en orden en la lectura; no dice que la lectura sea limpia.
+- **Un solo lector.** Toda la transcripción la hizo un modelo de Claude. La primera copia de la cifra se guardó en git antes de leer el claro. La
+  segunda, del 30 de diciembre, se hizo con la clave y el claro a la vista: cambia 48 lugares.
+- **La medida es parcial.** Cuenta las letras del descifrado que salen en orden en la lectura; no dice que la lectura sea limpia. En la última edición no
+  se tienen en cuenta la h, las letras dobles ni las parejas u/v e i/j/y.
 - **La prueba 2 se diseñó mirando el entrenamiento.** El sistema por piezas se vio en la alineación de los tres párrafos de
   entrenamiento; el cuarto no se miró con ninguna tabla hasta sellar la predicción. La cifra y el claro del cuarto ya estaban copiados.
-- **Lo que difiere del descifrado de la época** son sobre todo palabras escritas con un grupo propio que sale una sola vez (V. M., Su
-  Santidad, agora, aunque) y confusiones r/l y l/m en marcas de encima pequeñas.
+- **Lo que difiere del descifrado de la época** es casi todo ortografía («ofrecido» y «offrescido»). Además la cifra pone «en ella», y el
+  descifrado, «en ello».
 - **Búsqueda de lecturas anteriores.** El tomo y la carta no están en el catálogo ni en los leads de Cyphersolver (comprobado el 27 y el
-  28 de diciembre de 2026). No hemos encontrado ninguna lectura anterior de esta clave.
+  28 de diciembre de 2026). La clave sí estaba publicada, y no la encontramos entonces.
 
 ## Cómo reproducirlo
 
@@ -203,6 +242,7 @@ python3 -I analisis/prueba_clave_1573.py . comprobar
 python3 -I analisis/partir_tramos.py .
 python3 -I analisis/prueba_tabla_compuesta.py . comprobar
 python3 -I analisis/edicion_1580_v2.py .
+python3 -I analisis/edicion_1580_v3.py .
 ```
 
 ## Licencia y créditos
@@ -210,5 +250,6 @@ python3 -I analisis/edicion_1580_v2.py .
 - **Fotos:** Biblioteca Nacional de España, MSS/18181, CC BY 4.0.
 - **Este trabajo:** el código va con licencia MIT ([LICENSE](LICENSE)); textos, figuras y resultados, con CC BY 4.0
   ([LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md)).
+- **Clave Cp.30:** J. P. Devos y S. Tomokiyo; copia de Brice Dudout en Cyphersolver, CC BY 4.0.
 - Transcripción, tabla y lectura hechas con Claude Code (Claude, de Anthropic), dirigido por el autor.
 - **Retratos:** Wikimedia Commons, cada uno con la licencia que se indica en [su apartado](#contexto-histórico-y-personajes).

@@ -7,7 +7,8 @@ Biblioteca Nacional de España, MSS/18181, ff. 36-39, CC BY 4.0. Back to the [fr
 **How to read this page.** The letter has three parts: it opens in clear (f. 36r), goes on in cipher (ff. 36v and 38r) and ends in clear (end of f. 38r and f. 38v). This is our translation; the Spanish text with regularised spelling is on the [Spanish page](lectura_carta_1580.md). In [brackets], what is illegible or doubtful.
 
 - The clear parts are our own copy from the photographs. Line by line, in the original spelling: [`resultados/claro_36r_38v_v1.txt`](resultados/claro_36r_38v_v1.txt).
-- The part in cipher is given here from **the decipherment made by the King's secretariat in 1580** (f. 37): [`resultados/claro_v1.txt`](resultados/claro_v1.txt). Our key reads the same text at 87%: [`resultados/edicion_v2.txt`](resultados/edicion_v2.txt).
+- The part in cipher is given here from **the decipherment made by the King's secretariat in 1580** (f. 37): [`resultados/claro_v2.txt`](resultados/claro_v2.txt). The cipher, read with the published key Cp.30, says the same: [`resultados/edicion_v3.txt`](resultados/edicion_v3.txt).
+- **Corrected on 30 December 2026:** the first sentence of the cipher had been misread, and there are no gaps left in that part.
 
 ## 1. In clear (f. 36r)
 
@@ -19,13 +20,13 @@ Biblioteca Nacional de España, MSS/18181, ff. 36-39, CC BY 4.0. Back to the [fr
 
 ## 2. In cipher (ff. 36v and 38r)
 
-> About […] the feeling, about the treatment of the [most illustrious?] legate, full satisfaction; and the grievances that I said he had written of, you should understand that they concerned only the business itself and […], and that as for all the rest they say that [he assures?] me he is very content.
+> Here there is no shadow of resentment over the treatment of the legate, but full satisfaction; and the grievances that I said he had written of, I understand that they concerned only the business itself and the commission he went on, and that as for all the rest they say that he shows himself very pleased.
 >
-> I wrote to the Viceroy of Naples about the matter that the Dean of Calahorra proposed to Your Majesty, so that he might […] advise me what should be done in that business and […] and give notice of what […]. Although he has answered that he thought I should try to find out, through the Cardinal of Como, whether His Holiness had discussed that matter with the Dean, it seems to me very ill-advised; for it could easily be that the Pope would not like the Cardinal of Como to learn of it, and that it might oblige him to say either that he did not remember any such talk, or to deny it; and that would put us in danger of losing this road that is now open for negotiating through him, which in my judgement I hold to be the safest, from what I have been able to gather from some words that they tell me the Pope has said about it. And of all this, and of everything else that has come up, I have informed the Viceroy of Naples; and when I have his answer, we shall see what should be done in this, as Your Majesty commands.
+> I wrote to the Viceroy of Naples about the matter that the Dean of Calahorra proposed to Your Majesty, so that he may advise and warn me of what should be done in that business; and although he has answered that he thought I should try to find out, through the Cardinal of Como, whether His Holiness had discussed that matter with the Dean, it seems to me very ill-advised; for it could easily be that the Pope would not like the Cardinal of Como to learn of it, and that it might oblige him to say either that he did not remember any such talk, or to deny it; and that would put us in danger of losing this road that is now open for negotiating through him, which in my judgement I hold to be the safest, from what I have been able to gather from some words that they tell me the Pope has said about it. And of all this, and of everything else that has come up, I have informed the Viceroy of Naples; and when his answer comes, we shall see what should be done in this, as Your Majesty commands.
 >
 > And as for the resentment, for now I do not think there is any call to deal with it, since the settlement of the matter of the jurisdictions goes on at the pace it has kept until now, and Your Majesty presupposes that the resentment is to be shown once the matter of the jurisdictions has first been settled.
 >
-> Giacomo Boncompagni wrote to me from the Villa that he had told His Holiness that this was a good occasion to persuade Your Majesty to make an expedition to England, and that for it he could offer Your Majesty the subsidy; and that the Pope had answered him that, now that Your Majesty was King of Portugal, you would not have so much need of help for the expedition; and that another time, when this matter had been raised, His Holiness had made a great offer for this enterprise, and that he spoke of it with much pleasure, although nothing came of it as regards the subsidy.
+> Giacomo Boncompagni wrote to me from the Villa that he had told His Holiness that this was a good occasion to persuade Your Majesty to make an expedition to England, and that for it he could offer Your Majesty the subsidy; and that the Pope had answered him that, now that Your Majesty was King of Portugal, you did not have so much need of help for the expedition; and that another time, when this matter had been raised, His Holiness had made a great offer for this enterprise, and that he spoke of it with much pleasure, although nothing came of it as regards the subsidy.
 
 ## 3. In clear (end of f. 38r, and f. 38v)
 
@@ -41,6 +42,7 @@ Biblioteca Nacional de España, MSS/18181, ff. 36-39, CC BY 4.0. Back to the [fr
 
 ## Notes
 
+- **"Resentment"** translates *sentimiento* (inferred from the context). "He", the one who had written of his grievances, seems to be the legate (inferred).
 - **The victory of Lisbon.** On 25 August 1580 the Duke of Alba's army defeated Don António, Prior of Crato, who also claimed the crown, at Alcântara, at the gates of Lisbon. The King's letter answered here was written five days later.
 - **Don António and the Infante Dom Luís.** Don António was the son of the Infante Dom Luís. That is why it counts in the ambassador's favour that, brought up in the father's household, he did not support the son.
 - **Juan Gómez de Silva** is João Gomes da Silva, envoy of Portugal to the Pope from 1573 to 1581 according to the [Fuggerzeitungen](https://fuggerzeitungen.univie.ac.at/en/personen/gomes-da-silva-joao) database. Until today we called him "Ruy Gómez de Silva": that was our mistake.
